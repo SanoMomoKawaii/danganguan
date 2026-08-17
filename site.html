@@ -1,0 +1,6253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>归泽市门户网站</title>
+<style>
+/* ========== 全局重置 ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ============================================================
+   #page-home 样式（来自 index.html - 归泽市政府首页）
+   ============================================================ */
+#page-home {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-home .top-banner {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 50%, #6b0000 100%);
+    color: #ffd700;
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#page-home .top-banner span {
+    color: #fff;
+    margin: 0 8px;
+}
+
+#page-home .header {
+    background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
+    border-top: 3px solid #8b0000;
+    border-bottom: 3px solid #8b0000;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+#page-home .header h1 {
+    font-family: "华文中宋", "STZhongsong", "SimSun", serif;
+    font-size: 42px;
+    color: #8b0000;
+    text-shadow: 2px 2px 0 #ffd700, 4px 4px 6px rgba(0,0,0,0.3);
+    letter-spacing: 8px;
+    font-weight: bold;
+}
+
+#page-home .header .subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+    letter-spacing: 4px;
+}
+
+#page-home .header .subtitle-en {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+}
+
+#page-home .deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(
+        90deg,
+        #8b0000 0,
+        #8b0000 20px,
+        #ffd700 20px,
+        #ffd700 40px
+    );
+}
+
+#page-home .navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-top: 1px solid #6a8abc;
+    border-bottom: 2px solid #1a3a5c;
+    padding: 0;
+}
+
+#page-home .navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#page-home .navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 24px;
+    font-size: 14px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#page-home .navbar li:first-child a {
+    border-left: 1px solid #6a8abc;
+}
+
+#page-home .navbar li a:hover {
+    background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-home .container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#page-home .notice-bar {
+    background: #fffbe6;
+    border-bottom: 1px dashed #c0a040;
+    padding: 6px 20px;
+    font-size: 12px;
+    color: #6b4500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-home .notice-bar .marquee {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 15px;
+}
+
+#page-home .notice-bar .marquee-content {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+    padding-left: 100%;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+#page-home .date-display {
+    color: #8b0000;
+    font-weight: bold;
+}
+
+#page-home .main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 0;
+}
+
+#page-home .section {
+    padding: 15px;
+}
+
+#page-home .section-left {
+    border-right: 1px dashed #b0b0b0;
+}
+
+#page-home .section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-home .section-title .more {
+    font-size: 11px;
+    font-weight: normal;
+    color: #ffd700;
+    text-decoration: none;
+}
+
+#page-home .section-title .more:hover {
+    text-decoration: underline;
+}
+
+#page-home .news-list {
+    list-style: none;
+}
+
+#page-home .news-list li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #d0d0d0;
+    font-size: 13px;
+    line-height: 1.8;
+    display: flex;
+    align-items: center;
+}
+
+#page-home .news-list li::before {
+    content: "▶";
+    color: #8b0000;
+    margin-right: 8px;
+    font-size: 10px;
+}
+
+#page-home .news-list li a {
+    color: #1a3a5c;
+    text-decoration: none;
+    flex: 1;
+}
+
+#page-home .news-list li a:hover {
+    color: #b8000f;
+    text-decoration: underline;
+}
+
+#page-home .news-list li .date {
+    color: #888;
+    font-size: 11px;
+    font-family: "Times New Roman", serif;
+}
+
+#page-home .news-item-special {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#page-home .news-item-special:hover {
+    background: #fff5e6;
+}
+
+#page-home .news-item-special .news-title {
+    color: #1a3a5c;
+}
+
+#page-home .news-item-special.garbled .news-title {
+    color: #2a4a2a;
+    font-family: "Courier New", monospace;
+    letter-spacing: 1px;
+    text-shadow: 0 0 2px rgba(0,255,0,0.3);
+}
+
+#page-home .news-item-special.garbled::before {
+    content: "█";
+    color: #006400;
+}
+
+#page-home .footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    border-top: 3px solid #8b0000;
+}
+
+#page-home .footer .footer-links {
+    margin-bottom: 10px;
+}
+
+#page-home .footer .footer-links a {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+#page-home .footer .footer-links a:hover {
+    text-decoration: underline;
+}
+
+#page-home .footer .copyright {
+    color: #8a9abc;
+    line-height: 1.8;
+}
+
+#page-home .counter {
+    background: #000;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    display: inline-block;
+    padding: 2px 8px;
+    margin-top: 8px;
+    border: 1px solid #444;
+    font-size: 11px;
+}
+
+#page-home .header-decoration {
+    position: absolute;
+    top: 20px;
+    font-size: 24px;
+}
+
+#page-home .header-decoration.left {
+    left: 30px;
+}
+
+#page-home .header-decoration.right {
+    right: 30px;
+}
+
+#page-home .friend-links {
+    background: #f5f5f0;
+    padding: 10px 20px;
+    border-top: 1px dashed #b0b0b0;
+    border-bottom: 1px dashed #b0b0b0;
+    font-size: 12px;
+    color: #666;
+}
+
+#page-home .friend-links a {
+    color: #2c4a7c;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+#page-home .friend-links a:hover {
+    color: #b8000f;
+    text-decoration: underline;
+}
+
+/* ============================================================
+   #page-archive 样式（来自 guaitan.html - 怪谈档案馆wiki）
+   ============================================================ */
+#page-archive {
+    font-family: "Georgia", "Times New Roman", "宋体", serif;
+    background: #1a1d14;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(40, 50, 30, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(50, 30, 20, 0.3) 0%, transparent 50%),
+        linear-gradient(180deg, #1a1d14 0%, #15170f 100%);
+    background-attachment: fixed;
+    color: #c5c2a5;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 100vh;
+    position: relative;
+}
+
+#page-archive::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+        repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+#page-archive .wiki-header {
+    background: linear-gradient(180deg, #2a2d1a 0%, #1f2214 100%);
+    border-bottom: 2px solid #5a3a1a;
+    padding: 15px 30px;
+    position: relative;
+}
+
+#page-archive .wiki-header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -2px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #8b3a1a 20%, #5a7a3a 50%, #8b3a1a 80%, transparent 100%);
+}
+
+#page-archive .wiki-logo { display: flex; align-items: center; gap: 15px; }
+
+#page-archive .wiki-logo-icon {
+    font-size: 40px;
+    color: #8b3a1a;
+    text-shadow: 0 0 8px rgba(139, 58, 26, 0.6);
+    animation: flicker 4s infinite;
+}
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    48% { opacity: 1; }
+    50% { opacity: 0.6; }
+    52% { opacity: 1; }
+    70% { opacity: 0.8; }
+}
+
+#page-archive .wiki-title {
+    font-family: "华文中宋", serif;
+    font-size: 28px;
+    color: #b5a87a;
+    letter-spacing: 4px;
+    text-shadow: 0 0 5px rgba(181, 168, 122, 0.4);
+}
+
+#page-archive .wiki-subtitle {
+    font-size: 11px;
+    color: #7a7560;
+    font-style: italic;
+    margin-top: 2px;
+    letter-spacing: 1px;
+}
+
+#page-archive .wiki-body {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #22251a;
+    border-left: 1px solid #3a3d2a;
+    border-right: 1px solid #3a3d2a;
+    min-height: calc(100vh - 120px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+#page-archive .sidebar {
+    width: 220px;
+    background: #1c1f13;
+    border-right: 1px solid #3a3d2a;
+    padding: 20px 0;
+    flex-shrink: 0;
+}
+
+#page-archive .sidebar-section { margin-bottom: 25px; }
+
+#page-archive .sidebar-title {
+    color: #8b3a1a;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 15px;
+    border-bottom: 1px solid #3a3d2a;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+#page-archive .sidebar ul { list-style: none; }
+
+#page-archive .sidebar li a {
+    display: block;
+    padding: 6px 15px 6px 25px;
+    color: #7a8a5a;
+    text-decoration: none;
+    font-size: 13px;
+    border-left: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+#page-archive .sidebar li a::before {
+    content: "⌂ ";
+    color: #5a3a1a;
+    margin-right: 4px;
+}
+
+#page-archive .sidebar li a:hover {
+    background: #2a2d1a;
+    color: #b5c28a;
+    border-left-color: #8b3a1a;
+}
+
+#page-archive .sidebar li a.active {
+    background: #2a2d1a;
+    color: #c5b27a;
+    border-left-color: #8b3a1a;
+    font-weight: bold;
+}
+
+#page-archive .search-box { padding: 0 15px; margin-bottom: 20px; }
+
+#page-archive .search-box input {
+    width: 100%;
+    background: #15170f;
+    border: 1px solid #3a3d2a;
+    color: #8a9a6a;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+#page-archive .search-box input::placeholder {
+    color: #5a5a40;
+    font-style: italic;
+}
+
+#page-archive .content {
+    flex: 1;
+    padding: 30px 40px;
+    background: #22251a;
+}
+
+#page-archive .article-header {
+    border-bottom: 1px solid #5a3a1a;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+#page-archive .article-title {
+    font-family: "华文中宋", serif;
+    font-size: 36px;
+    color: #c5b27a;
+    margin-bottom: 8px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 8px rgba(197, 178, 122, 0.3);
+}
+
+#page-archive .article-meta {
+    font-size: 12px;
+    color: #6a654a;
+    font-style: italic;
+}
+
+#page-archive .infobox {
+    float: right;
+    width: 280px;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    margin: 0 0 15px 25px;
+    font-size: 12px;
+}
+
+#page-archive .infobox-title {
+    background: #3a2a14;
+    color: #c5a87a;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 2px solid #5a3a1a;
+    letter-spacing: 2px;
+}
+
+#page-archive .infobox-image {
+    height: 160px;
+    background: #0a0d05;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3a3d2a;
+    font-size: 60px;
+    border-bottom: 1px solid #3a3d2a;
+    position: relative;
+    overflow: hidden;
+}
+
+#page-archive .infobox-image::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+        radial-gradient(circle at 30% 40%, rgba(60,80,40,0.2) 0%, transparent 40%),
+        radial-gradient(circle at 70% 60%, rgba(80,40,20,0.15) 0%, transparent 40%);
+}
+
+#page-archive .infobox-row {
+    display: flex;
+    border-bottom: 1px solid #2a2d1a;
+}
+
+#page-archive .infobox-label {
+    width: 90px;
+    background: #2a2d1a;
+    padding: 6px 8px;
+    color: #7a8a5a;
+    font-weight: bold;
+}
+
+#page-archive .infobox-value {
+    flex: 1;
+    padding: 6px 8px;
+    color: #a5a88a;
+}
+
+#page-archive .article-body p {
+    margin-bottom: 14px;
+    color: #b5b295;
+    text-align: justify;
+}
+
+#page-archive .article-body h2 {
+    color: #8b6a3a;
+    font-size: 20px;
+    border-bottom: 1px solid #3a3d2a;
+    padding-bottom: 5px;
+    margin: 25px 0 12px 0;
+    letter-spacing: 2px;
+}
+
+#page-archive .article-body h2::before {
+    content: "§ ";
+    color: #5a3a1a;
+}
+
+#page-archive .article-body h3 {
+    color: #7a6a4a;
+    font-size: 16px;
+    margin: 18px 0 8px 0;
+    letter-spacing: 1px;
+}
+
+#page-archive .article-body a {
+    color: #6a8a9a;
+    text-decoration: none;
+    border-bottom: 1px dashed #4a5a6a;
+}
+
+#page-archive .article-body a:hover {
+    color: #8abaaa;
+    border-bottom-color: #8abaaa;
+}
+
+#page-archive .quote-block {
+    border-left: 3px solid #5a3a1a;
+    background: #1c1f13;
+    padding: 12px 18px;
+    margin: 15px 0;
+    font-style: italic;
+    color: #8a8565;
+    font-family: "Georgia", serif;
+}
+
+#page-archive .citation {
+    color: #5a6a3a;
+    font-size: 10px;
+    vertical-align: super;
+    font-family: monospace;
+}
+
+#page-archive .entry-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #3a3d2a;
+}
+
+#page-archive .entry-nav a {
+    padding: 5px 12px;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    color: #7a8a5a;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+#page-archive .entry-nav a:hover {
+    background: #2a2d1a;
+    color: #c5b27a;
+    border-color: #5a3a1a;
+}
+
+#page-archive .entry-nav a.active {
+    background: #3a2a14;
+    color: #c5b27a;
+    border-color: #8b3a1a;
+}
+
+#page-archive .entry { display: none; }
+#page-archive .entry.active { display: block; }
+
+#page-archive .wiki-footer {
+    background: #15170f;
+    border-top: 2px solid #5a3a1a;
+    padding: 20px 30px;
+    text-align: center;
+    color: #5a5a40;
+    font-size: 11px;
+    font-style: italic;
+}
+
+#page-archive .wiki-footer .footer-note {
+    margin-bottom: 8px;
+    color: #7a6a4a;
+}
+
+#page-archive .wiki-footer .footer-warn {
+    color: #5a3a1a;
+    font-style: normal;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+#page-archive .danger-text {
+    color: #8b3a1a;
+    font-weight: bold;
+}
+
+#page-archive .glitch-text {
+    color: #6a8a5a;
+    text-shadow: 1px 0 0 #8b3a1a, -1px 0 0 #3a5a8a;
+}
+
+#page-archive .back-link {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #1c1f13;
+    border: 1px solid #5a3a1a;
+    padding: 8px 15px;
+    color: #7a8a5a;
+    text-decoration: none;
+    font-size: 12px;
+    z-index: 100;
+    transition: all 0.2s;
+}
+
+#page-archive .back-link:hover {
+    background: #3a2a14;
+    color: #c5b27a;
+}
+
+#page-archive .friend-link-box {
+    margin-top: 30px;
+    padding: 15px 18px;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    border-left: 4px solid #5a7a3a;
+}
+
+#page-archive .friend-link-box .label {
+    color: #7a8a5a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+#page-archive .friend-link-box a {
+    color: #8abaaa;
+    text-decoration: none;
+    border-bottom: 1px dashed #8abaaa;
+    font-size: 14px;
+}
+
+#page-archive .friend-link-box a:hover {
+    color: #c5b27a;
+    border-bottom-color: #c5b27a;
+}
+
+/* 全文字柳莺化模式 */
+body.willow-mode #page-archive * {
+    transition: color 0.3s;
+}
+body.willow-mode #page-archive .article-body,
+body.willow-mode #page-archive .sidebar,
+body.willow-mode #page-archive .wiki-header,
+body.willow-mode #page-archive .wiki-footer,
+body.willow-mode #page-archive .entry-nav {
+    opacity: 0.92;
+}
+
+/* ========== "回来吧" 序列 ========== */
+#page-archive .summon-btn {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 14px 40px;
+    background: #1c1f13;
+    border: 1px solid #5a3a1a;
+    color: #8b3a1a;
+    font-family: "华文中宋", serif;
+    font-size: 18px;
+    letter-spacing: 8px;
+    cursor: pointer;
+    z-index: 10001;
+    display: none;
+    animation: summonPulse 2s infinite, summonFlicker 4s infinite;
+    text-shadow: 0 0 8px rgba(139, 58, 26, 0.8);
+}
+
+#page-archive .summon-btn:hover {
+    background: #3a1a14;
+    color: #d4582a;
+    box-shadow: 0 0 20px rgba(139, 58, 26, 0.6);
+}
+
+@keyframes summonPulse {
+    0%, 100% { box-shadow: 0 0 10px rgba(139, 58, 26, 0.4); }
+    50% { box-shadow: 0 0 25px rgba(139, 58, 26, 0.8); }
+}
+
+@keyframes summonFlicker {
+    0%, 100% { opacity: 1; }
+    70% { opacity: 1; }
+    72% { opacity: 0.5; }
+    74% { opacity: 1; }
+}
+
+#page-archive .summon-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #050605;
+    z-index: 10002;
+    display: none;
+    overflow: hidden;
+    font-family: "华文中宋", "STZhongsong", serif;
+    color: #4a1010;
+    font-size: 20px;
+    letter-spacing: 4px;
+    line-height: 1.3;
+    word-break: break-all;
+    padding: 0;
+    user-select: none;
+}
+
+#page-archive .summon-overlay.show { display: block; }
+
+#page-archive .poem-layer {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(circle at center, #1a0505 0%, #000 80%);
+    z-index: 10003;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#page-archive .poem-layer.show { display: flex; }
+
+#page-archive .poem-text {
+    font-family: "MingLiU", "細明體", "PMingLiU", "華文中宋", "STZhongsong", serif;
+    color: #8b0000;
+    font-size: 32px;
+    line-height: 2.2;
+    letter-spacing: 6px;
+    text-align: center;
+    text-shadow:
+        0 0 10px rgba(139, 0, 0, 0.9),
+        0 0 25px rgba(139, 0, 0, 0.5),
+        2px 2px 0 #2a0000;
+    animation: poemBleed 3s ease-in, poemFlicker 5s infinite 3s;
+    font-weight: bold;
+}
+
+@keyframes poemBleed {
+    from { opacity: 0; filter: blur(20px); }
+    to { opacity: 1; filter: blur(0); }
+}
+
+@keyframes poemFlicker {
+    0%, 100% { color: #8b0000; text-shadow: 0 0 10px rgba(139,0,0,0.9), 0 0 25px rgba(139,0,0,0.5); }
+    50% { color: #b00000; text-shadow: 0 0 15px rgba(180,0,0,1), 0 0 35px rgba(180,0,0,0.7); }
+    75% { color: #5a0000; text-shadow: 0 0 8px rgba(90,0,0,0.8); }
+}
+
+#page-archive .credential-layer {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #000;
+    z-index: 10004;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#page-archive .credential-layer.show { display: flex; }
+
+#page-archive .credential-text {
+    font-family: "Courier New", monospace;
+    color: #00ff00;
+    font-size: 24px;
+    line-height: 2.2;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(0, 255, 0, 0.7);
+    animation: credFlicker 3s infinite, credFadeIn 1.5s ease-in;
+    text-align: center;
+}
+
+#page-archive .credential-text .label {
+    color: #00aa00;
+}
+
+@keyframes credFlicker {
+    0%, 100% { opacity: 1; }
+    97% { opacity: 1; }
+    98% { opacity: 0.4; }
+    99% { opacity: 1; }
+}
+
+@keyframes credFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ============================================================
+   #page-quiz 样式（来自 liuying_quiz.html - 柳莺识别测试）
+   ============================================================ */
+#page-quiz {
+    font-family: "Georgia", "Times New Roman", "宋体", serif;
+    background: #1a1d14;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(40, 50, 30, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(50, 30, 20, 0.3) 0%, transparent 50%),
+        linear-gradient(180deg, #1a1d14 0%, #15170f 100%);
+    background-attachment: fixed;
+    color: #c5c2a5;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 100vh;
+    position: relative;
+}
+
+#page-quiz::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+        repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+#page-quiz .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 30px 80px;
+}
+
+#page-quiz .page-header {
+    text-align: center;
+    border-bottom: 1px solid #5a3a1a;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+#page-quiz .page-title {
+    font-family: "华文中宋", serif;
+    font-size: 32px;
+    color: #c5b27a;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(197, 178, 122, 0.3);
+    margin-bottom: 10px;
+}
+
+#page-quiz .page-subtitle {
+    color: #7a7560;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+#page-quiz .page-subtitle .warn {
+    color: #8b3a1a;
+    font-style: normal;
+    margin-left: 15px;
+}
+
+#page-quiz .progress-bar {
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    height: 10px;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+#page-quiz .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3a5a1a, #5a7a3a, #8b6a3a);
+    width: 0%;
+    transition: width 0.6s ease;
+}
+
+#page-quiz .progress-text {
+    color: #7a8a5a;
+    font-size: 12px;
+    font-family: monospace;
+    text-align: right;
+    margin-bottom: 35px;
+}
+
+#page-quiz .intro {
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    border-left: 4px solid #5a7a3a;
+    padding: 16px 22px;
+    margin-bottom: 35px;
+    color: #a5a88a;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+#page-quiz .intro strong {
+    color: #c5b27a;
+}
+
+#page-quiz .question {
+    display: none;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    padding: 28px 32px;
+    margin-bottom: 25px;
+}
+
+#page-quiz .question.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+#page-quiz .question.fading {
+    animation: fadeOut 1.2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(-12px); filter: blur(2px); }
+}
+
+#page-quiz .question-number {
+    color: #8b3a1a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    font-family: monospace;
+}
+
+#page-quiz .question-text {
+    font-size: 16px;
+    color: #d5d2a5;
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+#page-quiz .question-text .hint {
+    color: #7a6a4a;
+    font-size: 12px;
+    font-style: italic;
+    display: block;
+    margin-top: 6px;
+}
+
+#page-quiz .options {
+    list-style: none;
+}
+
+#page-quiz .options li {
+    margin-bottom: 11px;
+}
+
+#page-quiz .option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 18px 12px 46px;
+    background: #22251a;
+    border: 1px solid #3a3d2a;
+    color: #b5b295;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    border-radius: 2px;
+}
+
+#page-quiz .option:hover:not(:disabled) {
+    background: #2a2d1a;
+    border-color: #5a3a1a;
+    color: #c5b27a;
+}
+
+#page-quiz .option::before {
+    content: attr(data-letter);
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #5a3a1a;
+    font-weight: bold;
+    font-size: 13px;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    width: 22px;
+    height: 22px;
+    text-align: center;
+    line-height: 20px;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+#page-quiz .option:hover:not(:disabled)::before {
+    color: #c5b27a;
+    border-color: #8b3a1a;
+}
+
+#page-quiz .option:disabled {
+    cursor: default;
+}
+
+#page-quiz .option.changed {
+    color: #6a8a5a;
+    text-shadow: 0 0 4px rgba(106, 138, 90, 0.5);
+    letter-spacing: 4px;
+}
+
+#page-quiz .option.changed::before {
+    background: #2a3a14;
+    border-color: #5a7a3a;
+    color: #b5c28a;
+}
+
+#page-quiz .option.dim {
+    opacity: 0.25;
+    filter: grayscale(0.6);
+}
+
+#page-quiz .result-page {
+    display: none;
+    background: #1c1f13;
+    border: 1px solid #3a3d2a;
+    padding: 50px 36px;
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+#page-quiz .result-page.active { display: block; }
+
+#page-quiz .result-title {
+    font-family: "华文中宋", serif;
+    font-size: 26px;
+    color: #c5b27a;
+    margin-bottom: 18px;
+    letter-spacing: 3px;
+}
+
+#page-quiz .result-text {
+    color: #b5b295;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+#page-quiz .result-text .bad {
+    color: #8b3a1a;
+    font-weight: bold;
+}
+
+#page-quiz .result-redirect {
+    margin-top: 24px;
+    font-size: 12px;
+    color: #7a6a4a;
+    font-style: italic;
+}
+
+#page-quiz .redirect-bar {
+    margin-top: 12px;
+    height: 3px;
+    background: #2a2d1a;
+    width: 240px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+#page-quiz .redirect-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #5a3a1a, #8b6a3a);
+    animation: fillBar 3s linear forwards;
+}
+
+@keyframes fillBar {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+
+/* ============================================================
+   #page-daily 样式（来自 guangze_daily.html - 归泽日报）
+   ============================================================ */
+#page-daily {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+#page-daily .container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#page-daily .top-bar {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 6px 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-daily .top-bar .left {
+    letter-spacing: 2px;
+}
+
+#page-daily .top-bar .right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+#page-daily .top-bar .right span {
+    color: #fff;
+}
+
+#page-daily .login-btn {
+    background: #ffd700;
+    color: #8b0000;
+    border: 1px solid #6b0000;
+    padding: 3px 12px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: none;
+}
+
+#page-daily .login-btn:hover {
+    background: #ffe040;
+}
+
+#page-daily .logout-btn {
+    background: transparent;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    padding: 3px 12px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#page-daily .masthead {
+    background: #fff;
+    text-align: center;
+    padding: 25px 20px 18px;
+    border-bottom: 3px double #8b0000;
+    position: relative;
+}
+
+#page-daily .masthead h1 {
+    font-family: "华文中宋", "STZhongsong", serif;
+    font-size: 48px;
+    color: #8b0000;
+    letter-spacing: 12px;
+    text-shadow: 2px 2px 0 #ffd700, 3px 3px 6px rgba(0,0,0,0.2);
+}
+
+#page-daily .masthead .meta {
+    font-size: 12px;
+    color: #555;
+    margin-top: 8px;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#page-daily .masthead .meta span {
+    padding: 0 8px;
+    border-left: 1px solid #aaa;
+}
+
+#page-daily .masthead .meta span:first-child { border-left: none; }
+
+#page-daily .deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(
+        90deg,
+        #8b0000 0, #8b0000 20px,
+        #ffd700 20px, #ffd700 40px
+    );
+}
+
+#page-daily .navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-top: 1px solid #6a8abc;
+    border-bottom: 2px solid #1a3a5c;
+}
+
+#page-daily .navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#page-daily .navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 22px;
+    font-size: 13px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+}
+
+#page-daily .navbar li:first-child a { border-left: 1px solid #6a8abc; }
+
+#page-daily .navbar li a:hover {
+    background: #6a8abc;
+    color: #ffd700;
+}
+
+#page-daily .headline {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px dashed #b0b0b0;
+}
+
+#page-daily .headline h2 {
+    font-family: "华文中宋", serif;
+    font-size: 32px;
+    color: #8b0000;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+#page-daily .headline .sub {
+    font-size: 14px;
+    color: #444;
+    letter-spacing: 1px;
+}
+
+#page-daily .main-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 0;
+}
+
+#page-daily .col-left {
+    padding: 18px 22px;
+    border-right: 1px dashed #b0b0b0;
+}
+
+#page-daily .col-right { padding: 18px 18px; }
+
+#page-daily .section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 5px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+}
+
+#page-daily .article {
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px dotted #c0c0c0;
+}
+
+#page-daily .article h3 {
+    font-family: "华文中宋", serif;
+    font-size: 18px;
+    color: #1a3a5c;
+    margin-bottom: 5px;
+}
+
+#page-daily .article h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#page-daily .article h3 a:hover {
+    color: #b8000f;
+    text-decoration: underline;
+}
+
+#page-daily .article .byline {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+#page-daily .article p {
+    font-size: 13px;
+    color: #222;
+    line-height: 1.8;
+    text-indent: 2em;
+}
+
+#page-daily .article-list { list-style: none; }
+
+#page-daily .article-list li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #d0d0d0;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#page-daily .article-list li::before {
+    content: "▶";
+    color: #8b0000;
+    margin-right: 8px;
+    font-size: 9px;
+}
+
+#page-daily .article-list li a {
+    color: #1a3a5c;
+    text-decoration: none;
+    flex: 1;
+}
+
+#page-daily .article-list li a:hover {
+    color: #b8000f;
+    text-decoration: underline;
+}
+
+#page-daily .article-list li .date {
+    color: #888;
+    font-size: 11px;
+}
+
+#page-daily .footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 16px;
+    font-size: 11px;
+    border-top: 3px solid #8b0000;
+    line-height: 1.8;
+}
+
+#page-daily .footer a {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+#page-daily .login-mask {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+#page-daily .login-mask.show { display: flex; }
+
+#page-daily .login-box {
+    background: #f5f5f0;
+    border: 2px outset #888;
+    width: 320px;
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.4);
+}
+
+#page-daily .login-title {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #ffd700;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-daily .login-title .close {
+    cursor: pointer;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    width: 18px;
+    height: 18px;
+    text-align: center;
+    line-height: 16px;
+    font-size: 12px;
+}
+
+#page-daily .login-body { padding: 20px 18px; }
+
+#page-daily .login-body .row {
+    margin-bottom: 12px;
+}
+
+#page-daily .login-body label {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+#page-daily .login-body input {
+    width: 100%;
+    border: 1px inset #888;
+    background: #fff;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+#page-daily .login-body .error {
+    color: #b8000f;
+    font-size: 11px;
+    margin-top: 8px;
+    min-height: 14px;
+}
+
+#page-daily .login-body .submit-row {
+    text-align: center;
+    margin-top: 16px;
+}
+
+#page-daily .login-body button {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    border: 1px solid #6b0000;
+    padding: 6px 28px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-daily .login-body button:hover {
+    background: linear-gradient(180deg, #d40010 0%, #a00000 100%);
+}
+
+/* ========== 隐藏层（恐怖配色） ========== */
+body.dark-mode #page-daily {
+    background: #0a0a08;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(60, 20, 20, 0.5) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(40, 30, 10, 0.4) 0%, transparent 50%);
+    background-attachment: fixed;
+    color: #c5b295;
+}
+
+body.dark-mode #page-daily::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+        repeating-linear-gradient(0deg, transparent 0, transparent 2px, rgba(0,0,0,0.06) 2px, rgba(0,0,0,0.06) 4px);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+body.dark-mode #page-daily .container {
+    background: #15140e;
+    border-left: 1px solid #3a2010;
+    border-right: 1px solid #3a2010;
+    box-shadow: 0 0 30px rgba(80, 0, 0, 0.5);
+}
+
+body.dark-mode #page-daily .top-bar {
+    background: linear-gradient(180deg, #4a0a0a 0%, #2a0000 100%);
+    color: #c5a87a;
+    border-bottom: 2px solid #5a1a10;
+    text-shadow: 1px 1px 2px #000;
+}
+
+body.dark-mode #page-daily .login-btn {
+    background: #5a1a10;
+    color: #c5a87a;
+    border-color: #2a0000;
+}
+
+body.dark-mode #page-daily .login-btn:hover {
+    background: #7a2a10;
+}
+
+body.dark-mode #page-daily .logout-btn {
+    color: #c5a87a;
+    border-color: #c5a87a;
+}
+
+body.dark-mode #page-daily .masthead {
+    background: #15140e;
+    border-bottom: 3px double #5a1a10;
+}
+
+body.dark-mode #page-daily .masthead h1 {
+    color: #8b2a1a;
+    text-shadow: 2px 2px 0 #2a0000, 0 0 15px rgba(139, 42, 26, 0.6);
+}
+
+body.dark-mode #page-daily .masthead .meta {
+    color: #6a5540;
+}
+
+body.dark-mode #page-daily .deco-line {
+    background: repeating-linear-gradient(
+        90deg,
+        #5a1a10 0, #5a1a10 20px,
+        #3a2010 20px, #3a2010 40px
+    );
+}
+
+body.dark-mode #page-daily .navbar {
+    background: linear-gradient(180deg, #2a1010 0%, #1a0505 100%);
+    border-top: 1px solid #3a2010;
+    border-bottom: 2px solid #2a0000;
+}
+
+body.dark-mode #page-daily .navbar li a {
+    color: #a59575;
+    border-right-color: #3a2010;
+}
+
+body.dark-mode #page-daily .navbar li:first-child a {
+    border-left-color: #3a2010;
+}
+
+body.dark-mode #page-daily .navbar li a:hover {
+    background: #3a2010;
+    color: #d4582a;
+}
+
+body.dark-mode #page-daily .headline {
+    border-bottom: 1px dashed #3a2010;
+}
+
+body.dark-mode #page-daily .headline h2 {
+    color: #8b2a1a;
+    text-shadow: 0 0 12px rgba(139, 42, 26, 0.5);
+}
+
+body.dark-mode #page-daily .headline .sub {
+    color: #7a6540;
+}
+
+body.dark-mode #page-daily .col-left {
+    border-right: 1px dashed #3a2010;
+}
+
+body.dark-mode #page-daily .section-title {
+    background: linear-gradient(180deg, #3a2010 0%, #2a1010 100%);
+    color: #c5a87a;
+    border: 1px solid #1a0505;
+    box-shadow: inset 0 1px 0 #5a2a1a;
+}
+
+body.dark-mode #page-daily .article {
+    border-bottom: 1px dotted #3a2010;
+}
+
+body.dark-mode #page-daily .article h3 {
+    color: #8b6a3a;
+}
+
+body.dark-mode #page-daily .article h3 a:hover {
+    color: #d4582a;
+}
+
+body.dark-mode #page-daily .article .byline {
+    color: #5a4530;
+}
+
+body.dark-mode #page-daily .article p {
+    color: #9a8a65;
+}
+
+body.dark-mode #page-daily .article-list li {
+    border-bottom: 1px dotted #3a2010;
+}
+
+body.dark-mode #page-daily .article-list li::before {
+    color: #8b2a1a;
+}
+
+body.dark-mode #page-daily .article-list li a {
+    color: #8a9a6a;
+}
+
+body.dark-mode #page-daily .article-list li a:hover {
+    color: #d4582a;
+}
+
+body.dark-mode #page-daily .article-list li .date {
+    color: #5a4530;
+}
+
+body.dark-mode #page-daily .footer {
+    background: linear-gradient(180deg, #1a0505 0%, #0a0202 100%);
+    color: #5a4530;
+    border-top: 3px solid #5a1a10;
+}
+
+body.dark-mode #page-daily .footer a {
+    color: #8b6a3a;
+}
+
+#page-daily .dark-warn-box {
+    background: #2a1010;
+    border: 1px solid #5a1a10;
+    border-left: 4px solid #8b2a1a;
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    color: #c5a87a;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+#page-daily .dark-warn-box strong {
+    color: #d4582a;
+}
+
+#page-daily .dark-warn-box::before {
+    content: "⚠ ";
+    color: #8b2a1a;
+}
+
+#page-daily .article.cursed h3 {
+    color: #8b2a1a;
+    text-shadow: 0 0 8px rgba(139, 42, 26, 0.4);
+}
+
+#page-daily .article.cursed .byline {
+    color: #5a1a10;
+}
+
+#page-daily .article.cursed p {
+    color: #9a8a65;
+}
+
+#page-daily .article.cursed .warning-tag {
+    display: inline-block;
+    background: #5a1a10;
+    color: #d4582a;
+    padding: 1px 6px;
+    font-size: 10px;
+    margin-left: 8px;
+    border: 1px solid #8b2a1a;
+    letter-spacing: 1px;
+}
+
+#page-daily .normal-mode-content { display: block; }
+#page-daily .dark-mode-content { display: none; }
+
+body.dark-mode #page-daily .normal-mode-content { display: none; }
+body.dark-mode #page-daily .dark-mode-content { display: block; }
+
+#page-daily .login-status {
+    font-size: 11px;
+    color: #ffd700;
+    font-style: italic;
+}
+
+body.dark-mode #page-daily .login-status {
+    color: #d4582a;
+}
+
+/* ============================================================
+   #page-tv 样式（归泽电视台 GZTV - 千禧复古风）
+   ============================================================ */
+#page-tv {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+    position: relative;
+}
+
+#page-tv .container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#page-tv .top-banner {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 50%, #6b0000 100%);
+    color: #ffd700;
+    text-align: center;
+    padding: 6px 0;
+    font-weight: bold;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+#page-tv .header {
+    background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
+    border-top: 3px solid #8b0000;
+    border-bottom: 3px solid #8b0000;
+    padding: 18px 20px 14px;
+    text-align: center;
+    position: relative;
+}
+
+#page-tv .header h1 {
+    font-family: "华文中宋", "STZhongsong", serif;
+    font-size: 40px;
+    color: #b8000f;
+    text-shadow: 2px 2px 0 #ffd700, 3px 3px 6px rgba(0,0,0,0.3);
+    letter-spacing: 6px;
+    animation: tv-blink 1.2s infinite;
+}
+
+#page-tv .header .gztv-en {
+    font-size: 13px;
+    color: #8b0000;
+    letter-spacing: 4px;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+#page-tv .header .tv-date {
+    font-size: 12px;
+    color: #555;
+    margin-top: 6px;
+    letter-spacing: 2px;
+}
+
+@keyframes tv-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.78; }
+}
+
+#page-tv .deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(90deg, #8b0000 0, #8b0000 20px, #ffd700 20px, #ffd700 40px);
+}
+
+#page-tv .search-bar {
+    background: #fffbe6;
+    border-bottom: 1px dashed #c0a040;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+#page-tv .search-bar input {
+    width: 260px;
+    border: 1px inset #888;
+    background: #fff;
+    padding: 4px 8px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+#page-tv .search-bar button {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    border: 1px solid #6b0000;
+    padding: 4px 14px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-tv .navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-top: 1px solid #6a8abc;
+    border-bottom: 2px solid #1a3a5c;
+}
+
+#page-tv .navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#page-tv .navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 22px;
+    font-size: 13px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+}
+
+#page-tv .navbar li:first-child a { border-left: 1px solid #6a8abc; }
+#page-tv .navbar li a:hover { background: #6a8abc; color: #ffd700; }
+
+#page-tv .tv-content { padding: 16px 20px; }
+
+#page-tv .section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 5px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 14px 0 10px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+}
+
+#page-tv .tv-headline {
+    border: 2px dashed #8b0000;
+    background: #fff7e6;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+#page-tv .tv-headline h3 {
+    font-family: "华文中宋", serif;
+    font-size: 18px;
+    color: #b8000f;
+    margin-bottom: 4px;
+}
+
+#page-tv .tv-headline p {
+    font-size: 12px;
+    color: #444;
+    line-height: 1.7;
+}
+
+#page-tv .program-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+#page-tv .program-table th {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #ffd700;
+    padding: 6px 10px;
+    border: 1px solid #1a3a5c;
+    text-align: center;
+}
+
+#page-tv .program-table td {
+    border: 1px solid #b0b0b0;
+    padding: 5px 10px;
+}
+
+#page-tv .program-table tr:nth-child(even) td { background: #f5f5f0; }
+#page-tv .program-table td.time { color: #b8000f; font-weight: bold; width: 90px; text-align: center; }
+
+#page-tv .vod-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 4px;
+    padding: 0;
+}
+
+#page-tv .vod-list li {
+    border: 1px solid #888;
+    background: #f5f5f0;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s;
+    list-style: none;
+}
+
+#page-tv .vod-list li:hover { background: #fff0d0; }
+
+#page-tv .vod-list .play-icon {
+    font-size: 28px;
+    color: #b8000f;
+    display: block;
+    margin-bottom: 4px;
+}
+
+#page-tv .vod-list .vod-title {
+    font-size: 12px;
+    color: #1a3a5c;
+    font-weight: bold;
+}
+
+#page-tv .vod-list .vod-meta {
+    font-size: 11px;
+    color: #888;
+    margin-top: 2px;
+}
+
+#page-tv .friend-links {
+    background: #f5f5f0;
+    padding: 10px 20px;
+    border-top: 1px dashed #b0b0b0;
+    font-size: 12px;
+    color: #666;
+}
+
+#page-tv .friend-links a {
+    color: #2c4a7c;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+#page-tv .friend-links a:hover { color: #b8000f; text-decoration: underline; }
+
+#page-tv .footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 14px;
+    font-size: 11px;
+    border-top: 3px solid #8b0000;
+    line-height: 1.8;
+}
+
+/* ===== 电视台浮窗广告（廉价弹窗风） ===== */
+#page-tv .tv-popup-ad {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 280px;
+    background: #fffccd;
+    border: 3px dashed #ff0000;
+    box-shadow: 0 0 0 2px #ffff00, 4px 4px 12px rgba(0,0,0,0.4);
+    padding: 10px 12px 12px;
+    z-index: 9998;
+    animation: tv-borderflash 0.5s infinite alternate;
+    font-family: "宋体", serif;
+}
+
+@keyframes tv-borderflash {
+    from { border-color: #ff0000; box-shadow: 0 0 0 2px #ffff00, 4px 4px 12px rgba(0,0,0,0.4); }
+    to { border-color: #ffff00; box-shadow: 0 0 0 2px #ff0000, 4px 4px 12px rgba(0,0,0,0.4); }
+}
+
+#page-tv .tv-popup-ad .ad-close {
+    position: absolute;
+    top: 2px;
+    right: 6px;
+    cursor: pointer;
+    color: #f00;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1;
+    border: 1px solid #f00;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    background: #fff;
+}
+
+#page-tv .tv-popup-ad .ad-title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 6px 0 8px;
+    letter-spacing: 2px;
+    animation: tv-rainbow 0.6s infinite;
+    font-family: "华文中宋", "黑体", serif;
+}
+
+@keyframes tv-rainbow {
+    0% { color: #ff0000; }
+    20% { color: #ff8800; }
+    40% { color: #00cc00; }
+    60% { color: #0066ff; }
+    80% { color: #aa00ff; }
+    100% { color: #ff0000; }
+}
+
+#page-tv .tv-popup-ad .ad-stars {
+    text-align: center;
+    font-size: 14px;
+    color: #ff0;
+    letter-spacing: 4px;
+    animation: tv-star 0.4s infinite;
+    text-shadow: 0 0 4px #f00;
+    margin-bottom: 6px;
+}
+
+@keyframes tv-star {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+#page-tv .tv-popup-ad .ad-body {
+    font-size: 13px;
+    color: #800000;
+    line-height: 1.9;
+    text-align: center;
+    background: #ffe0e0;
+    border: 1px dotted #f00;
+    padding: 6px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#page-tv .tv-popup-ad .ad-input {
+    width: 100%;
+    border: 2px inset #f0a;
+    background: #fff;
+    padding: 5px 6px;
+    font-family: inherit;
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #800;
+}
+
+#page-tv .tv-popup-ad .ad-submit {
+    display: block;
+    width: 100%;
+    background: linear-gradient(180deg, #ff0088 0%, #cc0066 100%);
+    color: #ffff00;
+    border: 2px outset #ff0;
+    padding: 6px 0;
+    font-family: "黑体", "宋体", serif;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    letter-spacing: 6px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-tv .tv-popup-ad .ad-submit:hover { background: linear-gradient(180deg, #ff3399 0%, #ee0077 100%); }
+
+/* ============================================================
+   #page-404 样式（千禧复古404）
+   ============================================================ */
+#page-404 {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#page-404 .err-box {
+    background: #ffffff;
+    border: 2px solid #8b0000;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 50px 70px;
+    max-width: 520px;
+}
+
+#page-404 .err-code {
+    font-family: "Times New Roman", serif;
+    font-size: 120px;
+    font-weight: bold;
+    color: #b8000f;
+    line-height: 1;
+    text-shadow: 3px 3px 0 #ffd700, 5px 5px 8px rgba(0,0,0,0.3);
+    animation: tv-blink 1s infinite;
+}
+
+#page-404 .err-text {
+    font-size: 16px;
+    color: #333;
+    margin: 18px 0 8px;
+    letter-spacing: 2px;
+}
+
+#page-404 .err-sub {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 24px;
+}
+
+#page-404 .err-back {
+    display: inline-block;
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    border: 1px solid #6b0000;
+    padding: 8px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-404 .err-back:hover { background: linear-gradient(180deg, #d40010 0%, #a00000 100%); }
+
+/* ============================================================
+   #page-tv-search 搜索结果页（千禧复古）
+   ============================================================ */
+#page-tv-search {
+    font-family: "宋体", "SimSun", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%);
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+#page-tv-search .tvs-container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #fff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+#page-tv-search .tvs-top {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffd700;
+    font-size: 13px;
+}
+#page-tv-search .tvs-top a { color: #ffd700; text-decoration: none; margin-right: 14px; }
+#page-tv-search .tvs-head {
+    background: #fff;
+    padding: 18px 22px;
+    border-bottom: 3px double #8b0000;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+#page-tv-search .tvs-logo {
+    font-family: "华文中宋", serif;
+    font-size: 26px;
+    color: #8b0000;
+    letter-spacing: 4px;
+    text-shadow: 1px 1px 0 #ffd700;
+    white-space: nowrap;
+}
+#page-tv-search .tvs-search {
+    flex: 1;
+    display: flex;
+}
+#page-tv-search .tvs-search input {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px inset #888;
+    font-family: inherit;
+    font-size: 13px;
+}
+#page-tv-search .tvs-search button {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    color: #fff;
+    border: 1px solid #1a3a5c;
+    padding: 6px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+}
+#page-tv-search .tvs-main { padding: 22px; }
+#page-tv-search .tvs-result-title {
+    font-size: 14px;
+    color: #444;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #999;
+    margin-bottom: 14px;
+}
+#page-tv-search .tvs-result-title em {
+    color: #b8000f;
+    font-style: normal;
+    font-weight: bold;
+    margin: 0 4px;
+}
+#page-tv-search .tvs-item {
+    border: 1px solid #b0b0b0;
+    background: #fdfcf8;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+#page-tv-search .tvs-item:hover {
+    background: #fff9e8;
+    border-color: #8b0000;
+}
+#page-tv-search .tvs-item .ti-title {
+    font-family: "华文中宋", serif;
+    font-size: 16px;
+    color: #1a3a5c;
+    margin-bottom: 4px;
+}
+#page-tv-search .tvs-item:hover .ti-title { color: #b8000f; }
+#page-tv-search .tvs-item .ti-meta {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 6px;
+}
+#page-tv-search .tvs-item .ti-sum {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.7;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+#page-tv-search .tvs-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #888;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+#page-tv-search .tvs-footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 14px;
+    font-size: 11px;
+    border-top: 3px solid #8b0000;
+}
+#page-tv-search .tvs-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
+
+/* ============================================================
+   #page-tv-article 文章详情页（千禧复古）
+   ============================================================ */
+#page-tv-article {
+    font-family: "宋体", "SimSun", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%);
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+#page-tv-article .tva-container {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #fff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+#page-tv-article .tva-top {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #ffd700;
+    font-size: 13px;
+}
+#page-tv-article .tva-top a { color: #ffd700; text-decoration: none; margin-right: 14px; }
+#page-tv-article .tva-head {
+    background: #fff;
+    padding: 18px 30px 14px;
+    border-bottom: 1px dashed #999;
+}
+#page-tv-article .tva-title {
+    font-family: "华文中宋", serif;
+    font-size: 26px;
+    color: #1a3a5c;
+    letter-spacing: 2px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+#page-tv-article .tva-meta {
+    font-size: 12px;
+    color: #888;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 8px;
+}
+#page-tv-article .tva-body {
+    padding: 24px 30px 30px;
+    font-size: 15px;
+    color: #222;
+    line-height: 2;
+}
+#page-tv-article .tva-body p { margin-bottom: 14px; text-indent: 2em; }
+#page-tv-article .tva-footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 14px;
+    font-size: 11px;
+    border-top: 3px solid #8b0000;
+}
+#page-tv-article .tva-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
+#page-tv-article .tva-notfound {
+    padding: 60px 20px;
+    text-align: center;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+/* ============================================================
+   #page-incense 样式（诡异中式电子上香）
+   ============================================================ */
+#page-incense {
+    font-family: "华文中宋", "STZhongsong", "宋体", serif;
+    background: radial-gradient(circle at 50% 30%, #3a0808 0%, #1a0303 50%, #000 100%);
+    min-height: 100vh;
+    color: #c5a87a;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+#page-incense::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+        repeating-linear-gradient(45deg, rgba(139,0,0,0.08) 0, rgba(139,0,0,0.08) 1px, transparent 1px, transparent 12px),
+        repeating-linear-gradient(-45deg, rgba(80,40,0,0.06) 0, rgba(80,40,0,0.06) 1px, transparent 1px, transparent 12px);
+    pointer-events: none;
+    z-index: 1;
+}
+
+#page-incense .incense-title {
+    font-size: 26px;
+    color: #8b0000;
+    letter-spacing: 8px;
+    text-shadow: 0 0 12px rgba(139,0,0,0.9), 0 0 25px rgba(139,0,0,0.5);
+    padding: 36px 20px 10px;
+    position: relative;
+    z-index: 3;
+    animation: incense-flicker 3s infinite;
+}
+
+@keyframes incense-flicker {
+    0%, 100% { opacity: 1; text-shadow: 0 0 12px rgba(139,0,0,0.9), 0 0 25px rgba(139,0,0,0.5); }
+    50% { opacity: 0.8; text-shadow: 0 0 6px rgba(139,0,0,0.6), 0 0 15px rgba(139,0,0,0.3); }
+}
+
+#page-incense .incense-sub {
+    font-size: 12px;
+    color: #6a3a1a;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 3;
+    font-style: italic;
+}
+
+#page-incense .incense-stage {
+    position: relative;
+    z-index: 3;
+    margin: 10px auto 0;
+    width: 320px;
+    height: 300px;
+}
+
+#page-incense .censer {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    height: 110px;
+    background: linear-gradient(180deg, #5a2a10 0%, #2a1005 100%);
+    border: 3px solid #8b6a3a;
+    border-radius: 30px 30px 12px 12px;
+    box-shadow: 0 0 25px rgba(139,0,0,0.5), inset 0 4px 8px rgba(0,0,0,0.6);
+}
+
+#page-incense .censer::before {
+    content: "福溪娘娘";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #c5a87a;
+    font-size: 20px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 6px rgba(197,168,122,0.6);
+}
+
+#page-incense .censer::after {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 8px;
+    background: #1a0a05;
+    border: 2px solid #6a4a2a;
+    border-radius: 4px;
+}
+
+#page-incense .incense-sticks {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: none;
+    gap: 22px;
+    align-items: flex-end;
+}
+
+#page-incense .incense-sticks.show { display: flex; }
+
+#page-incense .incense-stick {
+    position: relative;
+    width: 4px;
+    height: 150px;
+    background: linear-gradient(180deg, #d4582a 0%, #8b3a1a 100%);
+    border-radius: 2px;
+}
+
+#page-incense .incense-stick::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 8px;
+    background: radial-gradient(circle, #ff3300 0%, #8b0000 70%, transparent 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 10px #ff3300, 0 0 18px rgba(255,51,0,0.6);
+    animation: incense-glow 0.8s infinite alternate;
+}
+
+@keyframes incense-glow {
+    from { box-shadow: 0 0 8px #ff3300, 0 0 14px rgba(255,51,0,0.5); }
+    to { box-shadow: 0 0 14px #ff5500, 0 0 24px rgba(255,85,0,0.8); }
+}
+
+#page-incense .incense-smoke {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 60px;
+    background: radial-gradient(ellipse at center, rgba(200,200,200,0.35) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(3px);
+    animation: incense-smoke-rise 3s infinite;
+}
+
+@keyframes incense-smoke-rise {
+    0% { transform: translate(-50%, 0) scale(0.6); opacity: 0.5; }
+    50% { opacity: 0.35; }
+    100% { transform: translate(-50%, -80px) scale(1.6); opacity: 0; }
+}
+
+#page-incense .incense-input-row {
+    position: relative;
+    z-index: 3;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 460px;
+    padding: 0 20px;
+}
+
+#page-incense .incense-input {
+    flex: 1;
+    background: #1a0303;
+    border: 1px solid #6a2a1a;
+    color: #c5a87a;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#page-incense .incense-input::placeholder { color: #6a3a1a; font-style: italic; }
+
+#page-incense .incense-submit {
+    background: linear-gradient(180deg, #8b0000 0%, #5a0000 100%);
+    color: #ffd700;
+    border: 1px solid #2a0000;
+    padding: 8px 24px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    letter-spacing: 4px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-incense .incense-submit:hover { background: linear-gradient(180deg, #b00000 0%, #700000 100%); }
+
+/* 血字（随机大小、旋转、渐显） */
+#page-incense .blood-text {
+    position: fixed;
+    z-index: 50;
+    color: #b00000;
+    font-family: "华文中宋", serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px rgba(176,0,0,0.9), 0 0 20px rgba(176,0,0,0.6), 2px 2px 0 #2a0000;
+    animation: incense-blood-in 1.2s ease forwards;
+    pointer-events: none;
+    white-space: nowrap;
+    transform-origin: center center;
+}
+
+@keyframes incense-blood-in {
+    from { opacity: 0; filter: blur(8px); }
+    to { opacity: 1; filter: blur(0); }
+}
+
+/* 水滴晕染扩散层（替代原 ::after 直线下流渗血） */
+#page-incense .incense-ink {
+    position: fixed;
+    z-index: 45;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(120,0,0,0.85) 0%, rgba(80,0,0,0.5) 40%, rgba(40,0,0,0) 100%);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    animation: incense-ink-spread 3s ease-out forwards;
+}
+
+@keyframes incense-ink-spread {
+    0% { width: 0; height: 0; opacity: 0; }
+    20% { opacity: 0.8; }
+    100% { width: var(--spread-size, 200px); height: var(--spread-size, 200px); opacity: 0.6; }
+}
+
+/* 血水上涨层 */
+#page-incense .blood-flood {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: linear-gradient(180deg, rgba(120,0,0,0.5) 0%, rgba(139,0,0,0.85) 100%);
+    z-index: 60;
+    height: 0;
+    box-shadow: inset 0 8px 16px rgba(0,0,0,0.6);
+}
+
+#page-incense .blood-flood.rising { animation: incense-flood 8s ease-in forwards; }
+
+@keyframes incense-flood {
+    from { height: 0; }
+    to { height: 100%; }
+}
+
+/* 长生血药按钮（铺满全屏网格） */
+#page-incense .elixir-btn {
+    position: fixed;
+    z-index: 70;
+    width: 100px;
+    height: 40px;
+    background: #8b0000;
+    color: #000;
+    border: 2px solid #ff0000;
+    padding: 0;
+    font-family: "华文中宋", serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    text-shadow: 0 0 3px rgba(255,200,0,0.5);
+    box-shadow: 0 0 10px rgba(255,0,0,0.7);
+    animation: elixir-blink 0.4s infinite alternate;
+    overflow: hidden;
+}
+
+@keyframes elixir-blink {
+    from { background: #8b0000; box-shadow: 0 0 10px rgba(255,0,0,0.7); }
+    to { background: #ff0000; box-shadow: 0 0 20px rgba(255,80,80,1); }
+}
+
+#page-incense .incense-back {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 3;
+    color: #6a3a1a;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #5a2a1a;
+    padding: 5px 12px;
+}
+
+#page-incense .incense-back:hover { color: #c5a87a; border-color: #c5a87a; }
+
+/* ============================================================
+   #page-museum 样式（归泽市博物馆 - 千禧复古风格）
+   ============================================================ */
+#page-museum {
+    font-family: "宋体", "SimSun", "Times New Roman", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(45deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(315deg, #c9c6c0 25%, #d4d0c8 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+    position: relative;
+}
+
+#page-museum .museum-back {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 5;
+    color: #8b0000;
+    text-decoration: none;
+    font-size: 12px;
+    border: 1px solid #8b0000;
+    padding: 5px 12px;
+    background: #fff;
+}
+
+#page-museum .museum-back:hover {
+    background: #fff5e6;
+    color: #b8000f;
+}
+
+#page-museum .museum-top-banner {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 50%, #6b0000 100%);
+    color: #ffd700;
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#page-museum .museum-header {
+    background: linear-gradient(180deg, #ffffff 0%, #e8e4dc 100%);
+    border-top: 3px solid #8b0000;
+    border-bottom: 3px solid #8b0000;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+#page-museum .museum-header h1 {
+    font-family: "华文中宋", "STZhongsong", "SimSun", serif;
+    font-size: 42px;
+    color: #8b0000;
+    text-shadow: 2px 2px 0 #ffd700, 4px 4px 6px rgba(0,0,0,0.3);
+    letter-spacing: 8px;
+    font-weight: bold;
+}
+
+#page-museum .museum-header .subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+    letter-spacing: 4px;
+}
+
+#page-museum .museum-header .subtitle-en {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+}
+
+#page-museum .museum-deco-line {
+    height: 6px;
+    background: repeating-linear-gradient(
+        90deg,
+        #8b0000 0, #8b0000 20px,
+        #ffd700 20px, #ffd700 40px
+    );
+}
+
+#page-museum .museum-date-bar {
+    background: #fffbe6;
+    border-bottom: 1px dashed #c0a040;
+    padding: 6px 20px;
+    font-size: 12px;
+    color: #6b4500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page-museum .museum-date-bar .museum-date {
+    color: #8b0000;
+    font-weight: bold;
+}
+
+#page-museum .museum-date-bar .museum-notice {
+    color: #6b4500;
+}
+
+#page-museum .museum-navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-top: 1px solid #6a8abc;
+    border-bottom: 2px solid #1a3a5c;
+}
+
+#page-museum .museum-navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#page-museum .museum-navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 22px;
+    font-size: 14px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#page-museum .museum-navbar li:first-child a {
+    border-left: 1px solid #6a8abc;
+}
+
+#page-museum .museum-navbar li a:hover {
+    background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-museum .museum-navbar li a.active {
+    background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-museum .museum-container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    padding: 18px 20px 25px;
+    min-height: 400px;
+}
+
+#page-museum .museum-section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #1a3a5c;
+    box-shadow: inset 0 1px 0 #8a9abc;
+}
+
+#page-museum .museum-tab { display: none; }
+#page-museum .museum-tab.show { display: block; }
+
+/* 文物卡片 */
+#page-museum .relic-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+#page-museum .relic-card {
+    border: 2px solid #8b0000;
+    background: #fffbe6;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+}
+
+#page-museum .relic-img {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #d4d0c8 0%, #9a958a 100%);
+    border: 1px solid #5a3a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: #5a3a1a;
+    flex-shrink: 0;
+    text-shadow: 1px 1px 0 rgba(255,255,255,0.5);
+}
+
+#page-museum .relic-info { flex: 1; min-width: 0; }
+
+#page-museum .relic-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #8b0000;
+    margin-bottom: 4px;
+}
+
+#page-museum .relic-tag {
+    display: inline-block;
+    background: #8b0000;
+    color: #ffd700;
+    font-size: 11px;
+    padding: 1px 8px;
+    margin-bottom: 6px;
+    border: 1px solid #6b0000;
+}
+
+#page-museum .relic-meta {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+#page-museum .relic-desc {
+    font-size: 12px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 文创商城 */
+#page-museum .museum-search-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+#page-museum .museum-search-row input {
+    flex: 1;
+    border: 1px solid #888;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 13px;
+    background: #fff;
+}
+
+#page-museum .museum-search-row input:focus {
+    outline: none;
+    border-color: #8b0000;
+    box-shadow: 0 0 3px rgba(139,0,0,0.3);
+}
+
+#page-museum .museum-search-row button {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    color: #fff;
+    border: 1px solid #1a3a5c;
+    padding: 6px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#page-museum .museum-search-row button:hover {
+    background: linear-gradient(180deg, #6a8abc 0%, #4a6a9c 100%);
+    color: #ffd700;
+}
+
+#page-museum .museum-search-result {
+    margin-bottom: 15px;
+    display: none;
+}
+
+#page-museum .museum-no-result {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 14px;
+    background: #f5f5f0;
+    border: 1px dashed #b0b0b0;
+}
+
+#page-museum .shop-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+#page-museum .shop-card {
+    border: 1px solid #888;
+    background: #fff;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+    box-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+#page-museum .shop-card .shop-img {
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(135deg, #e8e4dc 0%, #c0c0c0 100%);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #5a3a1a;
+    border: 1px solid #aaa;
+}
+
+#page-museum .shop-card .shop-name {
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+#page-museum .shop-card .shop-price {
+    color: #b8000f;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+#page-museum .shop-card .shop-cart-btn {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #fff;
+    border: 1px solid #6b0000;
+    padding: 3px 10px;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+#page-museum .shop-card .shop-cart-btn:hover {
+    background: linear-gradient(180deg, #d40010 0%, #a00000 100%);
+}
+
+#page-museum .shop-card-special .shop-img {
+    background: linear-gradient(135deg, #2a8a8a 0%, #1a5a5a 100%);
+    color: #c0f0e0;
+    border: 1px solid #1a5a5a;
+}
+
+#page-museum .shop-card-special .shop-desc {
+    font-size: 11px;
+    color: #444;
+    margin: 4px 0 6px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+#page-museum .shop-card-special .shop-buy-btn {
+    background: linear-gradient(180deg, #2a8a6a 0%, #1a5a4a 100%);
+    color: #fff;
+    border: 1px solid #1a5a4a;
+    padding: 4px 14px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#page-museum .shop-card-special .shop-buy-btn:hover {
+    background: linear-gradient(180deg, #3aaa8a 0%, #2a7a6a 100%);
+}
+
+/* 购买弹窗 */
+#page-museum .museum-buy-mask {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+#page-museum .museum-buy-mask.show { display: flex; }
+
+#page-museum .museum-buy-box {
+    background: #fff;
+    border: 2px solid #8b0000;
+    width: 380px;
+    font-family: "宋体", serif;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+#page-museum .museum-buy-title {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 8px 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#page-museum .museum-buy-product {
+    padding: 12px;
+    border-bottom: 1px dashed #c0a040;
+    font-size: 13px;
+    background: #fffbe6;
+    line-height: 1.8;
+}
+
+#page-museum .museum-buy-product strong {
+    color: #8b0000;
+}
+
+#page-museum .museum-buy-row {
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+}
+
+#page-museum .museum-buy-row label {
+    width: 70px;
+    color: #444;
+}
+
+#page-museum .museum-buy-row input {
+    flex: 1;
+    border: 1px solid #888;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 13px;
+    background: #fff;
+}
+
+#page-museum .museum-buy-row input:focus {
+    outline: none;
+    border-color: #8b0000;
+}
+
+#page-museum .museum-buy-row input[readonly] {
+    background: #f0f0f0;
+    color: #888;
+    cursor: not-allowed;
+}
+
+#page-museum .museum-buy-buttons {
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    background: #f5f5f0;
+}
+
+#page-museum .museum-buy-buttons button {
+    margin: 0 8px;
+    padding: 6px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid #888;
+}
+
+#page-museum #museumBuyConfirm {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #fff;
+    border-color: #6b0000;
+    font-weight: bold;
+}
+
+#page-museum #museumBuyConfirm:hover {
+    background: linear-gradient(180deg, #d40010 0%, #a00000 100%);
+}
+
+#page-museum #museumBuyCancel {
+    background: #e8e4dc;
+    color: #333;
+}
+
+#page-museum #museumBuyCancel:hover {
+    background: #d4d0c8;
+}
+
+/* 地址自动填入动画层 */
+#page-museum .museum-addr-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.88);
+    z-index: 150;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #ffd700;
+    font-family: "宋体", serif;
+    text-align: center;
+}
+
+#page-museum .museum-addr-overlay.show { display: flex; }
+
+#page-museum .museum-addr-label {
+    font-size: 24px;
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+#page-museum .museum-addr-text {
+    font-size: 36px;
+    letter-spacing: 6px;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255,215,0,0.6);
+    min-height: 50px;
+}
+
+#page-museum .museum-addr-char {
+    display: inline-block;
+    opacity: 0;
+    animation: museum-type-in 0.4s ease forwards;
+}
+
+@keyframes museum-type-in {
+    0% { opacity: 0; filter: blur(6px); transform: translateY(8px); }
+    100% { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
+
+/* 第一災 血災 全屏覆盖 */
+#page-museum .museum-disaster-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #000;
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#page-museum .museum-disaster-overlay.show { display: flex; }
+
+#page-museum .museum-disaster-text {
+    font-family: "华文中宋", "STZhongsong", "SimSun", serif;
+    font-size: 72px;
+    color: #8b0000;
+    letter-spacing: 20px;
+    text-shadow:
+        0 0 10px rgba(180,0,0,0.9),
+        0 0 25px rgba(255,0,0,0.6),
+        0 0 45px rgba(255,0,0,0.4);
+    opacity: 0;
+    will-change: opacity, filter, transform;
+}
+
+#page-museum .museum-disaster-text.museum-show {
+    animation: museum-disaster-appear 2.5s ease forwards;
+}
+
+@keyframes museum-disaster-appear {
+    0% { opacity: 0; filter: blur(20px); transform: scale(1.1); }
+    100% { opacity: 1; filter: blur(0); transform: scale(1); }
+}
+
+#page-museum .museum-disaster-text.museum-ash {
+    animation: museum-ash-disperse 2.5s ease forwards;
+}
+
+@keyframes museum-ash-disperse {
+    0% { opacity: 1; filter: blur(0); transform: translateY(0) scale(1) rotate(0deg); }
+    50% { opacity: 0.5; filter: blur(4px); transform: translateY(-20px) scale(1.05) rotate(2deg); }
+    100% { opacity: 0; filter: blur(20px); transform: translateY(-80px) scale(1.2) rotate(5deg); }
+}
+
+/* ========== 归泽市图书馆 ========== */
+#page-library {
+    font-family: "宋体", "SimSun", serif;
+    background: #d4d0c8;
+    background-image:
+        linear-gradient(135deg, #c9c6c0 25%, transparent 25%),
+        linear-gradient(225deg, #c9c6c0 25%, transparent 25%);
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+#page-library .lib-container {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #fff;
+    border-left: 1px solid #888;
+    border-right: 1px solid #888;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+#page-library .lib-topbar {
+    background: linear-gradient(180deg, #b8000f 0%, #8b0000 100%);
+    color: #ffd700;
+    padding: 6px 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #ffd700;
+}
+#page-library .lib-topbar .right { display: flex; gap: 10px; align-items: center; }
+#page-library .lib-masthead {
+    background: #fff;
+    text-align: center;
+    padding: 22px 20px 16px;
+    border-bottom: 3px double #8b0000;
+}
+#page-library .lib-masthead h1 {
+    font-family: "华文中宋", serif;
+    font-size: 44px;
+    color: #8b0000;
+    letter-spacing: 10px;
+    text-shadow: 2px 2px 0 #ffd700;
+}
+#page-library .lib-masthead .meta {
+    font-size: 12px;
+    color: #555;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+#page-library .lib-deco {
+    height: 5px;
+    background: repeating-linear-gradient(90deg, #8b0000 0 20px, #ffd700 20px 40px);
+}
+#page-library .lib-navbar {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    border-bottom: 2px solid #1a3a5c;
+}
+#page-library .lib-navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#page-library .lib-navbar li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 22px;
+    font-size: 13px;
+    border-right: 1px solid #6a8abc;
+    font-weight: bold;
+}
+#page-library .lib-navbar li:first-child a { border-left: 1px solid #6a8abc; }
+#page-library .lib-navbar li a:hover { background: #6a8abc; color: #ffd700; }
+#page-library .lib-search {
+    text-align: center;
+    padding: 14px 20px;
+    background: #f5f5f0;
+    border-bottom: 1px solid #ccc;
+}
+#page-library .lib-search input {
+    width: 280px;
+    padding: 4px 8px;
+    border: 1px inset #888;
+    font-family: inherit;
+    font-size: 13px;
+}
+#page-library .lib-search button {
+    background: linear-gradient(180deg, #4a6a9c 0%, #2c4a7c 100%);
+    color: #fff;
+    border: 1px solid #1a3a5c;
+    padding: 4px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+#page-library .lib-main {
+    padding: 18px 22px;
+}
+#page-library .lib-section-title {
+    background: linear-gradient(180deg, #6a8abc 0%, #2c4a7c 100%);
+    color: #fff;
+    padding: 5px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 14px;
+    border: 1px solid #1a3a5c;
+}
+#page-library .book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+#page-library .book-card {
+    border: 1px solid #888;
+    background: #fdfcf8;
+    padding: 10px 12px;
+    cursor: default;
+}
+#page-library .book-card .b-title {
+    font-family: "华文中宋", serif;
+    font-size: 16px;
+    color: #1a3a5c;
+    margin-bottom: 4px;
+}
+#page-library .book-card .b-meta {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 6px;
+}
+#page-library .book-card .b-desc {
+    font-size: 12px;
+    color: #333;
+    line-height: 1.7;
+}
+#page-library .book-card.exodus .b-title {
+    color: #4a2a1a;
+    cursor: default;
+    display: inline-block;
+    position: relative;
+}
+#page-library .book-card.exodus .b-title.unlocked {
+    color: #8b0000;
+    text-decoration: underline;
+    cursor: pointer;
+    text-shadow: 0 0 6px rgba(139,0,0,0.4);
+}
+#page-library .lib-footer {
+    background: linear-gradient(180deg, #2c4a7c 0%, #1a3a5c 100%);
+    color: #c0d0e0;
+    text-align: center;
+    padding: 14px;
+    font-size: 11px;
+    border-top: 3px solid #8b0000;
+}
+#page-library .lib-footer a { color: #ffd700; text-decoration: none; margin: 0 6px; }
+
+/* ========== 书籍内容页（恐怖风格）========== */
+#page-library-book {
+    font-family: "宋体", "SimSun", serif;
+    background: radial-gradient(circle at center, #1a0505 0%, #000 80%);
+    background-attachment: fixed;
+    color: #b09080;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+#page-library-book::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: repeating-linear-gradient(0deg, transparent 0 2px, rgba(60,0,0,0.1) 2px 4px);
+    pointer-events: none;
+    z-index: 1;
+}
+#page-library-book .book-content {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+#page-library-book .book-title {
+    text-align: center;
+    font-family: "华文中宋", serif;
+    font-size: 42px;
+    color: #8b0000;
+    letter-spacing: 8px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px rgba(139,0,0,0.6), 2px 2px 0 #2a0000;
+}
+#page-library-book .back-link {
+    display: block;
+    color: #8b6a3a;
+    margin-bottom: 20px;
+    text-decoration: none;
+    font-size: 12px;
+}
+#page-library-book .back-link:hover { color: #d4582a; }
+#page-library-book .verse {
+    font-size: 15px;
+    color: #8a7560;
+    line-height: 2.2;
+    margin-bottom: 18px;
+    text-indent: 2em;
+    letter-spacing: 1px;
+}
+#page-library-book .verse .corrupt {
+    color: #5a1a10;
+}
+#page-library-book .verse .garble {
+    color: #6a3a1a;
+    font-family: monospace;
+}
+#page-library-book .plague-title {
+    text-align: center;
+    font-family: "华文中宋", serif;
+    font-size: 28px;
+    color: #8b0000;
+    letter-spacing: 6px;
+    margin: 40px 0 24px;
+    text-shadow: 0 0 12px rgba(139,0,0,0.5);
+}
+#page-library-book .plague-list {
+    border-top: 1px solid #3a1010;
+}
+#page-library-book .plague-item {
+    border-bottom: 1px solid #3a1010;
+    padding: 18px 16px;
+}
+#page-library-book .plague-item .p-head {
+    font-family: "华文中宋", serif;
+    font-size: 20px;
+    color: #c5a87a;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+#page-library-book .plague-item .p-name {
+    color: #444;
+    margin-left: 12px;
+    transition: color 0.4s, text-shadow 0.4s;
+}
+#page-library-book .plague-item .p-name.locked {
+    color: #444;
+    text-shadow: none;
+}
+#page-library-book .plague-item .p-name.unlocked {
+    color: #ffd700;
+    text-shadow: 0 0 12px rgba(255,215,0,0.8), 0 0 24px rgba(255,215,0,0.4);
+    font-weight: bold;
+}
+#page-library-book .plague-item .p-desc {
+    font-size: 13px;
+    color: #6a4a3a;
+    line-height: 2;
+    letter-spacing: 1px;
+    font-family: "华文中宋", serif;
+}
+
+</style>
+</head>
+<body>
+
+<!-- ========== 归泽市政府首页（#home） ========== -->
+<section class="page" id="page-home" style="display:block">
+
+<div class="top-banner">
+    <span>★</span> 欢迎访问归泽市人民政府门户网站 <span>★</span> 本站最佳分辨率 1024×768 <span>★</span> 请使用IE6.0以上浏览器
+</div>
+
+<div class="header">
+    <div class="header-decoration left">🏛</div>
+    <div class="header-decoration right">🏛</div>
+    <h1>归泽市人民政府</h1>
+    <div class="subtitle">GUANG ZE SHI REN MIN ZHENG FU</div>
+    <div class="subtitle-en">People's Government of Guize City</div>
+</div>
+
+<div class="deco-line"></div>
+
+<div class="navbar">
+    <ul>
+        <li><a href="#">首页</a></li>
+        <li><a href="#">政务公开</a></li>
+        <li><a href="#">新闻动态</a></li>
+        <li><a href="#">办事服务</a></li>
+        <li><a href="#">市民信箱</a></li>
+        <li><a href="#">投资归泽</a></li>
+        <li><a href="#">走进归泽</a></li>
+    </ul>
+</div>
+
+<div class="container">
+
+    <div class="notice-bar">
+        <span class="date-display" id="currentDate"></span>
+        <div class="marquee">
+            <div class="marquee-content">
+                ★ 归泽市第十二届人民代表大会第三次会议胜利召开 ★ 我市获评"全国文明城市"称号 ★ 归泽新区建设稳步推进 ★ 本市公共图书馆系统全面升级 ★ 市民服务热线：12345
+            </div>
+        </div>
+        <span style="color:#8b0000;">[公告]</span>
+    </div>
+
+    <div class="main-content">
+
+        <div class="section section-left">
+            <div class="section-title">
+                <span>◇ 政务要闻</span>
+                <a href="#" class="more">更多&gt;&gt;</a>
+            </div>
+            <ul class="news-list">
+                <li>
+                    <a href="#">市政府召开第45次常务会议 研究部署下半年经济工作</a>
+                    <span class="date">2026-08-14</span>
+                </li>
+                <li>
+                    <a href="#">我市与邻省签署跨区域生态保护合作协议</a>
+                    <span class="date">2026-08-12</span>
+                </li>
+                <li>
+                    <a href="#">归泽市2026年民生实事项目进展情况通报</a>
+                    <span class="date">2026-08-10</span>
+                </li>
+                <li>
+                    <a href="#">市领导赴归泽新区调研重点项目建设</a>
+                    <span class="date">2026-08-08</span>
+                </li>
+                <li>
+                    <a href="#">我市开展夏季安全生产大检查专项行动</a>
+                    <span class="date">2026-08-05</span>
+                </li>
+                <li>
+                    <a href="#">归泽市优化营商环境条例正式实施</a>
+                    <span class="date">2026-08-01</span>
+                </li>
+                <li>
+                    <a href="#">全市乡村振兴工作现场推进会召开</a>
+                    <span class="date">2026-07-28</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">
+                <span>◇ 市民新闻</span>
+                <a href="#" class="more">更多&gt;&gt;</a>
+            </div>
+            <ul class="news-list">
+                <li>
+                    <a href="#">我市新增三条公交线路 方便市民出行</a>
+                    <span class="date">2026-08-15</span>
+                </li>
+                <li>
+                    <a href="#">归泽老街历史风貌保护工程圆满完工</a>
+                    <span class="date">2026-08-13</span>
+                </li>
+                <li class="news-item-special" id="specialNews">
+                    <a class="news-title" href="javascript:void(0)" onclick="goToArchive()">归泽市图书馆地板失窃，市图书馆将闭馆重新装修</a>
+                    <span class="date">2026-08-11</span>
+                </li>
+                <li>
+                    <a href="#">第三十三届归泽荷花文化节隆重开幕</a>
+                    <span class="date">2026-08-09</span>
+                </li>
+                <li>
+                    <a href="#">市中心医院新增专家门诊 方便群众就医</a>
+                    <span class="date">2026-08-07</span>
+                </li>
+                <li>
+                    <a href="#">我市开展"文明市民"评选活动</a>
+                    <span class="date">2026-08-04</span>
+                </li>
+                <li>
+                    <a href="#">归泽体育中心改造升级正式启用</a>
+                    <span class="date">2026-07-30</span>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="friend-links">
+        <strong>友情链接：</strong>
+        <a href="#daily">归泽日报</a>|
+        <a href="#tv">归泽电视台</a>|
+        <a href="#">归泽市公安局</a>|
+        <a href="#">归泽市教育局</a>|
+        <a href="#library">归泽市图书馆</a>|
+        <a href="#museum">归泽市博物馆</a>|
+        <a href="#">中国政府网</a>|
+        <a href="#">归泽政务微博</a>
+    </div>
+
+</div>
+
+<div class="footer">
+    <div class="footer-links">
+        <a href="#">网站地图</a>|
+        <a href="#">联系我们</a>|
+        <a href="#">隐私声明</a>|
+        <a href="#">网站声明</a>|
+        <a href="#">无障碍浏览</a>
+    </div>
+    <div class="copyright">
+        主办单位：归泽市人民政府办公室 &nbsp; 承办单位：归泽市政务服务中心<br>
+        地址：归泽市人民路1号 &nbsp; 邮编：266000 &nbsp; 电话：0532-12345678<br>
+        网站备案号：鲁ICP备0000001号 &nbsp; 网站标识码：bm540000001<br>
+        <span class="counter">您是第 00273691 位访客</span>
+    </div>
+</div>
+
+</section>
+
+<!-- ========== 怪谈档案馆wiki（#archive） ========== -->
+<section class="page" id="page-archive" style="display:none">
+
+<a href="#home" class="back-link">← 返回归泽市</a>
+
+<!-- "回来吧" 召唤按钮 -->
+<button class="summon-btn" id="summonBtn">回 来 吧</button>
+
+<!-- 满屏"回来吧"覆盖层 -->
+<div class="summon-overlay" id="summonOverlay"></div>
+
+<!-- 繁体诗层 -->
+<div class="poem-layer" id="poemLayer">
+    <div class="poem-text">
+        蓼花蘸水火不滅，水鳥驚魚銀梭投。<br>
+        滿目荷花千萬頃，紅碧相雜敷清流。<br>
+        孫武已斬吳宮女，琉璃池上佳人頭。
+    </div>
+</div>
+
+<!-- 账号密码层 -->
+<div class="credential-layer" id="credentialLayer">
+    <div class="credential-text">
+        <div><span class="label">账号：</span>admin</div>
+        <div><span class="label">密码：</span>admin</div>
+    </div>
+</div>
+
+<div class="wiki-header">
+    <div class="wiki-logo">
+        <span class="wiki-logo-icon">☙</span>
+        <div>
+            <div class="wiki-title">怪谈档案馆</div>
+            <div class="wiki-subtitle">STRANGE TALES ARCHIVE · 编纂者匿名 · 阅览风险自负</div>
+        </div>
+    </div>
+</div>
+
+<div class="wiki-body">
+
+    <div class="sidebar">
+        <div class="search-box">
+            <input type="text" placeholder="检索条目…">
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">馆藏分类</div>
+            <ul>
+                <li><a href="#">鸟类志</a></li>
+                <li><a href="#">水域生态</a></li>
+                <li><a href="#">城市观察</a></li>
+                <li><a href="#">夜行物种</a></li>
+                <li><a href="#">观鸟指南</a></li>
+            </ul>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">热门条目</div>
+            <ul>
+                <li><a href="#" onclick="showEntry('yelu');return false;" class="active">夜鹭</a></li>
+                <li><a href="#" onclick="showEntry('hewu');return false;">河乌</a></li>
+                <li><a href="#" onclick="showEntry('hongwei');return false;">红尾水鸲</a></li>
+                <li><a href="#" onclick="showEntry('wudong');return false;">乌鸫</a></li>
+                <li><a href="#" onclick="showEntry('liuying');return false;">柳莺</a></li>
+                <li><a href="#" onclick="showEntry('haiou');return false;">海鸥</a></li>
+            </ul>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">编纂守则</div>
+            <ul>
+                <li><a href="#">归档规范</a></li>
+                <li><a href="#">投稿指南</a></li>
+                <li><a href="#">修订申请</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="entry-nav">
+            <a href="#" onclick="showEntry('yelu');return false;" class="active">夜鹭</a>
+            <a href="#" onclick="showEntry('hewu');return false;">河乌</a>
+            <a href="#" onclick="showEntry('hongwei');return false;">红尾水鸲</a>
+            <a href="#" onclick="showEntry('wudong');return false;">乌鸫</a>
+            <a href="#" onclick="showEntry('liuying');return false;">柳莺</a>
+            <a href="#" onclick="showEntry('haiou');return false;">海鸥</a>
+        </div>
+
+        <!-- 夜鹭 -->
+        <div class="entry active" id="entry-yelu">
+            <div class="article-header">
+                <div class="article-title">夜鹭</div>
+                <div class="article-meta">
+                    条目编号：BIR-001 · 最后修订：2026-07-15 · 分类：鹈形目·鹭科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">夜鹭</div>
+                <div class="infobox-image">🜃</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Nycticorax nycticorax</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">鹈形目 Pelecaniformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">鹭科 Ardeidae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">58–65 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">翼展</div>
+                    <div class="infobox-value">90–100 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">保护等级</div>
+                    <div class="infobox-value">无危（LC）</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">居留型</div>
+                    <div class="infobox-value">留鸟 / 部分迁徙</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>夜鹭（学名：<em>Nycticorax nycticorax</em>），又名黑顶夜鹭、灰洼子、星鸦，是鹭科夜鹭属的一种中型涉禽。广泛分布于世界各地，在中国全境均有记录，是城市及近郊水域最常见的鹭鸟之一。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>成鸟头顶、后颈黑绿色，具金属光泽；枕部披有2–3枚长带状白色饰羽，下垂至背上，极为醒目。上体余部及两翅灰色，下体白色。虹膜鲜红色，眼先裸出部分黄绿色，喙黑色，跗跖和趾黄色。<span class="citation">[2]</span></p>
+
+                <p>亚成鸟通体褐色，具淡色纵纹和斑点，与成鸟差异极大，易被误认为其他种类。约经两年换羽后方可获得成鸟羽色。</p>
+
+                <h2>生活习性</h2>
+                <p>夜鹭为典型的夜行性鸟类，白天多结群栖息于高大乔木的树冠层，性隐蔽，常缩颈久立不动，黄昏及夜间方外出觅食。主要以鱼、虾、水生昆虫、蛙类为食，偶食小型鸟类和鼠类。<span class="citation">[3]</span></p>
+
+                <p>繁殖期为4–7月，常与白鹭、池鹭等混群营巢于树冠，巢由枯枝构成，每窝产卵3–5枚，卵蓝绿色。雌雄共同孵卵，孵化期约22–26天。<span class="citation">[4]</span></p>
+
+                <h2>分布与栖息</h2>
+                <p>栖息于平原及低山丘陵地区的溪流、江河、湖泊、水库、沼泽、稻田等水域生境。在归泽市，归泽河沿岸、墨水湖湿地及各大城市公园的人工湖均为稳定栖息地。冬季北方种群南迁，当地留鸟与冬候鸟叠加，种群数量显著增加。<span class="citation">[1]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>夜鹭虽为城市常见鸟，但白天多隐匿于密林中，不易观察。最佳观测时间为黄昏前后，可于水边静候其飞出觅食。飞行时两翅扇动缓慢，呈典型的鹭类缩颈姿态，可据此识别。<span class="citation">[5]</span></p>
+            </div>
+        </div>
+
+        <!-- 河乌 -->
+        <div class="entry" id="entry-hewu">
+            <div class="article-header">
+                <div class="article-title">河乌</div>
+                <div class="article-meta">
+                    条目编号：BIR-002 · 最后修订：2026-06-20 · 分类：雀形目·河乌科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">河乌</div>
+                <div class="infobox-image">🜄</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Cinclus cinclus</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">雀形目 Passeriformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">河乌科 Cinclidae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">17–20 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">翼展</div>
+                    <div class="infobox-value">25–30 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">保护等级</div>
+                    <div class="infobox-value">无危（LC）</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>河乌（学名：<em>Cinclus cinclus</em>），又名普通河乌、白喉河乌，是河乌科河乌属的鸟类。以能够完全潜入水下、在湍急溪流底行走觅食而闻名，是雀形目中少数具备潜水能力的物种。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>成鸟通体几乎纯褐黑色，唯颏、喉及胸部纯白色，与体其余部分对比鲜明，此为该种最显著识别特征。喙短而直，黑色；虹膜深褐色；跗跖粗壮，铅灰色，适于在水中抓握岩石。尾短，常上下摆动。<span class="citation">[2]</span></p>
+
+                <p>体羽致密且富含油脂，可有效疏水；鼻孔具膜，潜水时可闭合；翼短而圆，适于在水中划动。这些特化结构使河乌能在水流中自如活动。<span class="citation">[3]</span></p>
+
+                <h2>生活习性</h2>
+                <p>栖息于海拔500–3500米的山地森林溪流中，尤喜水质清澈、多砾石的急流河段。主要在白天活动，常站在溪中岩石上，尾不停上下颤动，然后突然潜入水中，在水底翻转砾石，搜寻石蛾幼虫、蜉蝣稚虫、螺类、小鱼等食物。<span class="citation">[4]</span></p>
+
+                <p>繁殖期3–6月，在溪流两岸的石缝、树根下或桥墩缝隙中筑巢，巢呈圆顶状，入口侧向，由苔藓、草叶构成，内衬兽毛。每窝产卵4–5枚，卵纯白色。<span class="citation">[5]</span></p>
+
+                <h2>分布与栖息</h2>
+                <p>在归泽市，河乌主要分布于归泽山系各溪流上游，尤以水清水急的河段为多，是山地溪流生态系统的代表性物种。其存在可作为水质优良的指示生物。近年来由于上游部分河段采砂活动加剧，种群有向更高海拔退缩的趋势。<span class="citation">[1][6]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>河乌性羞怯，人靠近即潜入水中或顺流飞去。观测时宜着暗色衣物，沿溪岸悄悄前行，在弯道或岩石后静观，常可见其跃入水中觅食的精彩场景。<span class="citation">[5]</span></p>
+            </div>
+        </div>
+
+        <!-- 红尾水鸲 -->
+        <div class="entry" id="entry-hongwei">
+            <div class="article-header">
+                <div class="article-title">红尾水鸲</div>
+                <div class="article-meta">
+                    条目编号：BIR-003 · 最后修订：2026-07-02 · 分类：雀形目·鹟科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">红尾水鸲</div>
+                <div class="infobox-image">🜂</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Rhyacornis fuliginosa</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">雀形目 Passeriformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">鹟科 Muscicapidae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">12–14 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">尾羽特征</div>
+                    <div class="infobox-value">雄鸟尾羽砖红色</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">居留型</div>
+                    <div class="infobox-value">留鸟</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>红尾水鸲（学名：<em>Rhyacornis fuliginosa</em>），又名铅色水鸫、红尾溪鸲，是鹟科红尾水鸲属的小型鸣禽。雌雄异型，雄鸟独特的铅蓝体色搭配鲜红尾羽，极易在溪流环境中识别。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>雄鸟通体铅蓝灰色，额基部、眼先、颊部黑褐色；翅上覆羽与背同色，飞羽暗褐色，外翈具蓝灰色羽缘；尾上覆羽及尾羽均为鲜亮的砖红色，中央一对尾羽端部稍暗。雌鸟上体暗橄榄褐色，腰及尾上覆羽栗色，尾羽基部栗色而端部黑褐，下体灰褐色，具淡色鳞状斑纹。<span class="citation">[2][3]</span></p>
+
+                <h2>生活习性</h2>
+                <p>栖息于山区溪流、河谷、水渠等各类近水环境，尤喜水流不急、多砾石的河段。常单独或成对活动，多立于溪中突出的岩石上，尾羽不停上下、左右张合扇动，这是该种极具辨识度的行为特征。<span class="citation">[4]</span></p>
+
+                <p>主要以昆虫为食，包括甲虫、石蛾幼虫、蜉蝣、蚊蝇等，兼食少量植物种子和浆果。觅食时多从岩石上腾空飞起，在空中追捕飞虫，或在水面低空掠过，偶亦潜入水中啄食水生昆虫。<span class="citation">[3]</span></p>
+
+                <h2>繁殖生态</h2>
+                <p>繁殖期4–7月，营巢于溪流沿岸的岩石缝隙、桥墩裂隙或河岸土壁洞穴中。巢呈杯状，由苔藓、草根、须根构成，内垫兽毛和羽毛。每窝产卵3–5枚，卵淡青绿色，具淡红褐色斑点。<span class="citation">[5]</span></p>
+
+                <h2>分布与栖息</h2>
+                <p>在中国分布广泛，自华北至华南、西南均有。归泽市山区各溪流均可见，且分布海拔可低至近郊河道，在城市公园的人工水景中亦偶有记录，是适应性较强的一种溪生鸟类。<span class="citation">[1]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>雄鸟的红色尾羽是野外识别的关键，即使在远距离亦清晰可见。该鸟不甚畏人，在溪边长椅静坐片刻，常有个体飞至附近岩石上活动，是摄影爱好者的良好拍摄对象。<span class="citation">[6]</span></p>
+            </div>
+        </div>
+
+        <!-- 乌鸫 -->
+        <div class="entry" id="entry-wudong">
+            <div class="article-header">
+                <div class="article-title">乌鸫</div>
+                <div class="article-meta">
+                    条目编号：BIR-004 · 最后修订：2026-07-18 · 分类：雀形目·鸫科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">乌鸫</div>
+                <div class="infobox-image">🜔</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Turdus merula</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">雀形目 Passeriformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">鸫科 Turdidae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">24–27 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">别名</div>
+                    <div class="infobox-value">百舌、反舌、黑鸫</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">居留型</div>
+                    <div class="infobox-value">留鸟</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>乌鸫（学名：<em>Turdus merula</em>），又名百舌、反舌、黑鸫，是鸫科鸫属的广布性鸟类。因鸣声嘹亮婉转，且善于模仿其他鸟类鸣声，自古即有"百舌"之称，是中国诗词中常见的歌咏对象。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>雄鸟通体乌黑，具微弱的金属光泽；喙和眼圈亮黄色，虹膜褐色，脚黑褐色。雌鸟较雄鸟略大，体色偏暗褐，下体具不明显的深色纵纹，喙色偏暗黄。亚成鸟体羽具浅棕色斑点，上体更显斑驳。<span class="citation">[2][3]</span></p>
+
+                <p>雄鸟喙的颜色随繁殖期变化：非繁殖期偏暗色，繁殖期转为鲜黄色，是判断个体繁殖状态的简易指标。<span class="citation">[4]</span></p>
+
+                <h2>生活习性</h2>
+                <p>乌鸫是城市中最常见的留鸟之一，栖息于林地、公园、庭院、农田等多种生境，尤喜地面开阔、有草地和灌丛交错的环境。性大胆，不甚畏人，常在草坪上奔跑，边走边低头搜寻蚯蚓、昆虫和植物种子。<span class="citation">[3]</span></p>
+
+                <p>鸣声极为丰富多变，繁殖期雄鸟可长时间鸣唱，声音悠扬婉转，并能模仿数十种其他鸟类的鸣声，甚至能模仿环境声如汽车喇叭、电话铃声等，故有"百舌"之美誉。<span class="citation">[5]</span></p>
+
+                <h2>繁殖生态</h2>
+                <p>繁殖期3–7月，每年可繁殖2窝。营巢于乔木枝杈、阳台花盆、空调外机等多种位置，巢呈深杯状，由泥、草茎、细根混合筑成，结构坚固。每窝产卵4–6枚，卵淡蓝绿色，密布浅褐色斑点。<span class="citation">[5]</span></p>
+
+                <h2>分布与栖息</h2>
+                <p>在中国东部、南部及新疆西部均有广泛分布。归泽市全域可见，是城市鸟类群落中的优势种之一，常在居民阳台筑巢，是人与野生鸟类和谐共处的典型代表。<span class="citation">[1][6]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>春季清晨在公园草坪上最易见到乌鸫觅食。注意观察其奔跑姿态与喙部黄色的明亮程度，可区分雌雄及繁殖状态。若在繁殖季听到复杂多变的鸣唱，循声往往能定位到树梢上高歌的雄鸟。<span class="citation">[6]</span></p>
+            </div>
+        </div>
+
+        <!-- 柳莺 -->
+        <div class="entry" id="entry-liuying">
+            <div class="article-header">
+                <div class="article-title">柳莺</div>
+                <div class="article-meta">
+                    条目编号：BIR-005 · 最后修订：2026-08-05 · 分类：雀形目·柳莺科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">柳莺</div>
+                <div class="infobox-image">🜁</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Phylloscopus spp.</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">雀形目 Passeriformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">柳莺科 Phylloscopidae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">属</div>
+                    <div class="infobox-value">柳莺属 Phylloscopus</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">中国种类</div>
+                    <div class="infobox-value">约 40 种</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">9–12 cm</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>柳莺是雀形目柳莺科柳莺属（<em>Phylloscopus</em>）鸟类的统称，是一类小型、树栖、以昆虫为食的鸣禽。该属种类繁多，外形高度相似，多为上体橄榄绿或褐色、下体淡色，具或明或暗的冠纹、眉纹和翼斑，是鸟类识别中公认难度最大的类群之一，被观鸟爱好者戏称为"柳莺地狱"。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>柳莺属共同特征为：体型小巧（通常体长不及12厘米），喙细小而尖，适于啄食叶片和枝条上的小型昆虫；腿细弱，常在枝叶间跳跃攀爬，极少下地；翅多尖长，尾短而稍凹。鸣声多为高亢、单调、重复的尖细叫声，部分种类繁殖期鸣声极具辨识度，是野外鉴别的最重要依据。<span class="citation">[2][3]</span></p>
+
+                <h2>常见种类</h2>
+                <p>在中国境内记录的柳莺属鸟类超过40种，归泽市及周边常见的迁徙与繁殖种类包括：<strong>黄腰柳莺</strong>（<em>P. proregulus</em>，腰柠檬黄，具两道翼斑、淡色冠纹）、<strong>黄眉柳莺</strong>（<em>P. inornatus</em>，眉纹黄白，腰色浅，两道翼斑）、<strong>极北柳莺</strong>（<em>P. borealis</em>，眉纹长而黄，上体灰绿，嘴较粗长）、<strong>冕柳莺</strong>（<em>P. coronatus</em>，冠纹明显，腰黄，翅斑一道）、<strong>冠纹柳莺</strong>（<em>P. claudiae</em>，头具三道黑黄相间条纹）、<strong>淡眉柳莺</strong>（<em>P. humei</em>，眉纹短而淡，下体灰白）、<strong>双斑绿柳莺</strong>（<em>P. plumbeitarsus</em>，极似极北但翼斑较大），以及近年被独立拆分的<strong>四川柳莺</strong>、<strong>云南柳莺</strong>、<strong>甘肃柳莺</strong>、<strong>华西柳莺</strong>等。<span class="citation">[1][4][5]</span></p>
+
+                <h2>生态习性</h2>
+                <p>柳莺几乎完全以昆虫为食，尤其嗜食蚜虫、叶蝉、小型甲虫及各种鳞翅目幼虫，是森林和园林生态系统中重要的食虫益鸟。繁殖期多在北方泰加林或高山灌丛，巢多置于地面或近地面土坡上，呈穹顶状，由苔藓、兽毛构成，极为隐蔽。<span class="citation">[3][6]</span></p>
+
+                <h2>鉴别难点</h2>
+                <p>柳莺属的种类鉴别一直是观鸟领域的最大挑战之一。许多近缘种外形极为相似，仅靠外观几乎无法区分，必须结合鸣声、迁徙时间、栖息生境、嘴型、冠纹深浅、翼斑数量和颜色等综合判断。近年来随着声学记录和分子系统学的发展，多个"隐存种"被陆续发现，该属分类仍在不断更新中。<span class="citation">[4][7]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>柳莺多在树冠层高速穿梭跳跃，肉眼难以追踪细节。建议携带8倍以上双筒望远镜，在春秋迁徙季到阔叶林或混交林的中层枝叶间耐心寻找。注意录制其鸣叫声音，往往比单凭外观更能锁定种类。<span class="citation">[5]</span></p>
+            </div>
+
+            <div class="friend-link-box">
+                <div class="label">◆ 友情链接 ◆</div>
+                <a href="#quiz">你真得能够辨认柳莺吗？</a>
+            </div>
+        </div>
+
+        <!-- 海鸥 -->
+        <div class="entry" id="entry-haiou">
+            <div class="article-header">
+                <div class="article-title">海鸥</div>
+                <div class="article-meta">
+                    条目编号：BIR-006 · 最后修订：2026-06-30 · 分类：鸻形目·鸥科
+                </div>
+            </div>
+
+            <div class="infobox">
+                <div class="infobox-title">海鸥</div>
+                <div class="infobox-image">🜖</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">学名</div>
+                    <div class="infobox-value">Larus canus</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">目</div>
+                    <div class="infobox-value">鸻形目 Charadriiformes</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">科</div>
+                    <div class="infobox-value">鸥科 Laridae</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">体长</div>
+                    <div class="infobox-value">40–46 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">翼展</div>
+                    <div class="infobox-value">110–125 cm</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">居留型</div>
+                    <div class="infobox-value">冬候鸟 / 旅鸟</div>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p>海鸥（学名：<em>Larus canus</em>），又名普通海鸥、灰鸥、黑尾鸥（归泽地区俗称中常将鸥类泛称"海鸥"，此点易引起混淆），是鸥科鸥属的一种中型游禽。典型的海滨鸟类，但冬季常向内陆大型湖泊及河流扩散。<span class="citation">[1][2]</span></p>
+
+                <h2>形态特征</h2>
+                <p>成鸟夏羽：头、颈白色，背、肩及翅上覆羽淡灰白色；初级飞羽灰黑色，近端部白色，形成显著翼尖白斑；腰、尾上覆羽及尾羽白色。冬羽：头部及颈侧具淡褐色纵纹，尤以眼周和耳区较密。喙黄色，无斑或仅下喙尖端具不甚明显的红色斑；虹膜黄色；脚和趾黄绿色至绿灰色。<span class="citation">[2][3]</span></p>
+
+                <p>海鸥亚成鸟羽色复杂，从初出壳的绒羽到首次繁殖羽需经历四次换羽，历时约两年，期间羽色由棕褐斑驳逐步过渡至成鸟的灰、白两色，是鸥类识别中极易出错的环节。<span class="citation">[3]</span></p>
+
+                <h2>生活习性</h2>
+                <p>典型的群居鸟类，常成群活动于海岸、河口、湖泊、水库、大型河流等处。食性庞杂，以鱼、虾、软体动物、水生昆虫为主，兼食啮齿类、幼鸟、卵、动物尸体及人类遗弃的食物残渣，是典型的机会主义取食者。<span class="citation">[4]</span></p>
+
+                <p>飞行姿态优雅，常借助海岸上升气流长时间滑翔，两翅伸展如同一把优雅的弓形，极少扇动翅膀。遇有渔船归港时，常成群尾随其后，争抢渔民丢弃的渔获下脚料。<span class="citation">[5]</span></p>
+
+                <h2>繁殖生态</h2>
+                <p>繁殖期5–7月，繁殖地位于中国东北、西伯利亚及北欧的苔原与森林湖泊岸边。常集群营巢于海岛或湖心岛的岩礁与草地上，巢由枯草和海藻构成，内垫羽毛。每窝产卵通常3枚，卵橄榄绿色，具深色斑点。<span class="citation">[5][6]</span></p>
+
+                <h2>归泽市记录</h2>
+                <p>归泽市虽为内陆城市，但距海岸线约300公里。每年10月至次年3月，墨水湖、归泽水库、大河口水库等处均有稳定的海鸥越冬种群记录，以普通海鸥和红嘴鸥为主，间或夹杂少量银鸥和遗鸥。冬季大风天气后，偶见灰背鸥、北极鸥等罕见迷鸟。<span class="citation">[1][6]</span></p>
+
+                <h3>观鸟提示</h3>
+                <p>冬季前往墨水湖观鸥，可携带少量面包屑投喂，鸥群会逐渐飞近，是观察细节的好时机。注意与红嘴鸥区分：普通海鸥体型较大、喙黄无红（或仅端斑极小），而红嘴鸥体型更小、喙全红。<span class="citation">[6]</span></p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="wiki-footer">
+    <div class="footer-note">
+        怪谈档案馆 · 非官方 · 非公开 · 阅览即同意不追究编纂者责任
+    </div>
+    <div>
+        本馆所有条目皆为匿名编纂，内容真实性无法核实。若因此引发任何心理或生理不适，本馆概不负责。
+    </div>
+    <div class="footer-warn">
+        ⚠ 您的本次阅览已被记录 ⚠
+    </div>
+</div>
+
+</section>
+
+<!-- ========== 柳莺识别测试（#quiz） ========== -->
+<section class="page" id="page-quiz" style="display:none">
+
+<div class="container">
+
+    <div class="page-header">
+        <div class="page-title">柳莺识别能力测试</div>
+        <div class="page-subtitle">
+            LEAF WARBLER IDENTIFICATION EXAM · LEVEL 3
+            <span class="warn">⚠ 共 10 题</span>
+        </div>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-text" id="progressText">0 / 10</div>
+
+    <div class="intro" id="introBox">
+        <strong>考试说明：</strong>本测试共 10 道选择题。请根据题干描述的形态特征、鸣声或栖息环境，选择最符合的柳莺种类。<br>
+        每题选择后<strong>无法修改</strong>，请慎重作答。
+    </div>
+
+    <!-- 题目容器 -->
+    <div id="quizArea"></div>
+
+    <!-- 结果页 -->
+    <div class="result-page" id="resultPage">
+        <div class="result-title">测试完成</div>
+        <div class="result-text" id="resultText"></div>
+        <div class="result-redirect">即将返回怪谈档案馆……</div>
+        <div class="redirect-bar"><div class="redirect-bar-fill"></div></div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- ========== 归泽日报（#daily） ========== -->
+<section class="page" id="page-daily" style="display:none">
+
+<div class="container">
+
+    <div class="top-bar">
+        <div class="left">★ 归泽日报电子版 ★ 星期日刊</div>
+        <div class="right">
+            <span id="dateDisplay"></span>
+            <span class="login-status" id="loginStatus"></span>
+            <button class="login-btn" id="loginBtn">登录</button>
+            <button class="logout-btn" id="logoutBtn" style="display:none;">退出</button>
+        </div>
+    </div>
+
+    <div class="masthead">
+        <h1>归 泽 日 报</h1>
+        <div class="meta">
+            <span>第 11472 期</span>
+            <span>归泽日报社出版</span>
+            <span>国内统一刊号 CN37-0001</span>
+            <span>邮发代号 23-001</span>
+        </div>
+    </div>
+
+    <div class="deco-line"></div>
+
+    <div class="navbar">
+        <ul>
+            <li><a href="javascript:void(0)">头版</a></li>
+            <li><a href="javascript:void(0)">要闻</a></li>
+            <li><a href="javascript:void(0)">本市新闻</a></li>
+            <li><a href="javascript:void(0)">国内国际</a></li>
+            <li><a href="javascript:void(0)">社会民生</a></li>
+            <li><a href="javascript:void(0)">文化副刊</a></li>
+            <li><a href="javascript:void(0)">体育</a></li>
+            <li><a href="javascript:void(0)">广告</a></li>
+        </ul>
+    </div>
+
+    <!-- ========== 正常模式内容 ========== -->
+    <div class="normal-mode-content">
+
+        <div class="headline">
+            <h2>我市夏日荷花文化节圆满落幕</h2>
+            <div class="sub">三十万市民共赏墨水湖畔十里荷塘 盛况持续七日</div>
+        </div>
+
+        <div class="main-grid">
+            <div class="col-left">
+                <div class="section-title">◇ 本市要闻</div>
+
+                <div class="article">
+                    <h3><a href="javascript:void(0)">墨水湖湿地公园一期改造工程竣工</a></h3>
+                    <div class="byline">本报记者 王明远 / 2026年8月15日</div>
+                    <p>历经八个月施工，墨水湖湿地公园一期改造工程于昨日正式竣工并通过验收。本次改造新增环湖步道4.2公里，亲水平台6处，并种植荷花新品种23种。市园林局相关负责人表示，湿地公园免费向市民开放，欢迎市民前往观赏游玩。</p>
+                </div>
+
+                <div class="article">
+                    <h3><a href="javascript:void(0)">我市中小学秋季开学时间确定</a></h3>
+                    <div class="byline">本报记者 李华 / 2026年8月14日</div>
+                    <p>市教育局昨日发布通知，全市中小学将于9月1日正式开学。各校需在8月25日前完成校园安全检查、教学设备维护和教师培训工作。新生报到时间为8月30日至31日。</p>
+                </div>
+
+                <div class="article">
+                    <h3><a href="javascript:void(0)">归泽老街夜市正式开张</a></h3>
+                    <div class="byline">本报记者 张文博 / 2026年8月13日</div>
+                    <p>备受市民期待的归泽老街夜市于8月12日晚正式开张。首日接待游客逾两万人次，特色小吃、手工艺品、民俗表演吸引了大量市民和外地游客。夜市营业时间为每日18时至24时，将持续至10月底。</p>
+                </div>
+            </div>
+
+            <div class="col-right">
+                <div class="section-title">◇ 简讯</div>
+                <ul class="article-list">
+                    <li><a href="javascript:void(0)">我市新增两条社区公交线路</a><span class="date">08-15</span></li>
+                    <li><a href="javascript:void(0)">市图书馆暑期读书月活动启动</a><span class="date">08-14</span></li>
+                    <li><a href="javascript:void(0)">归泽男篮夺得省联赛亚军</a><span class="date">08-13</span></li>
+                    <li><a href="javascript:void(0)">本周气温维持32℃以上</a><span class="date">08-13</span></li>
+                    <li><a href="javascript:void(0)">归泽新区招商签约3家企业</a><span class="date">08-12</span></li>
+                    <li><a href="javascript:void(0)">市中心医院开设夜间专家门诊</a><span class="date">08-11</span></li>
+                    <li><a href="javascript:void(0)">归泽河夏季防汛工作部署</a><span class="date">08-10</span></li>
+                </ul>
+
+                <div class="section-title" style="margin-top:18px;">◇ 天气预报</div>
+                <div style="font-size:12px;color:#444;line-height:1.9;padding:4px 0;">
+                    <strong>8月16日 星期日</strong><br>
+                    多云转晴，南风3级<br>
+                    气温 27℃ - 34℃<br>
+                    空气质量：良<br>
+                    <strong>8月17日</strong> 晴 28-35℃<br>
+                    <strong>8月18日</strong> 雷阵雨 26-32℃
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== 隐藏模式内容（登录后显示） ========== -->
+    <div class="dark-mode-content">
+
+        <div class="headline">
+            <h2>归泽市非自然灾祸档案</h2>
+            <div class="sub">仅限编辑部内部查阅 · 严禁外传 · 已加密</div>
+        </div>
+
+        <div class="dark-warn-box">
+            <strong>内部告示：</strong>您正在查阅归泽日报社编辑部内部档案。本栏目所有内容均为未公开的非自然灾祸记录，由本报记者秘密采集整理。未经主编书面许可，不得复制、转发或公开任何条目。如发现异常，请立即停止阅读并通知值班编辑。
+        </div>
+
+        <div class="main-grid">
+            <div class="col-left">
+                <div class="section-title">◆ 灾祸记录</div>
+
+                <div class="article cursed">
+                    <h3><a href="javascript:void(0)" id="dailyBloodArticle" style="color:inherit;text-decoration:none;">2008年福溪水库染血事件<span class="warning-tag">已归档</span></a></h3>
+                    <div class="byline">档案编号：DR-001 · 整理人：编辑部 · 2008年11月</div>
+                    <p>2008年11月3日上午，归泽市密咎区福溪水库突然变为血红，覆盖整个流域，异常水体呈血液状。约三个小时后水库恢复正常，然而在这之后仍有多起目睹水域变色的报告。上游无任何化工污染源……</p>
+                </div>
+
+                <!-- 更多条目由用户后期设定 -->
+
+                <div class="article" style="border-bottom:none;opacity:0.6;font-style:italic;color:#5a4530;font-size:12px;">
+                    ▍ 其他灾祸记录待整理 ▍<br>
+                    ▍ 本档案仅占位，后续由编辑部补充 ▍
+                </div>
+            </div>
+
+            <div class="col-right">
+                <div class="section-title">◆ 档案说明</div>
+                <div style="font-size:12px;color:#9a8a65;line-height:1.9;padding:4px 0;">
+                    本栏目收录归泽市范围内发生的、无法用现行科学解释的灾祸事件。所有条目均经编辑部多轮核实，但保留"无法解释"的原始状态，不做主观推测。
+                    <br><br>
+                    <strong style="color:#c5a87a;">查阅规则：</strong>
+                    <br>1. 仅供编辑部内部使用
+                    <br>2. 不得引用具体地名
+                    <br>3. 不得公开当事人姓名
+                    <br>4. 涉及生命的条目加红色标签
+                    <br>5. 退出登录后所有痕迹清除
+                </div>
+
+                <div class="section-title" style="margin-top:18px;">◆ 档案统计</div>
+                <div style="font-size:12px;color:#9a8a65;line-height:1.9;padding:4px 0;">
+                    <strong>已归档：</strong>1 条<br>
+                    <strong>待整理：</strong>— 条<br>
+                    <strong>封存：</strong>— 条<br>
+                    <strong>最早记录：</strong>2003年<br>
+                    <strong>最近更新：</strong>2003年8月
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div>
+            <a href="#home">返回市政府</a>|
+            <a href="javascript:void(0)">关于我们</a>|
+            <a href="javascript:void(0)">广告服务</a>|
+            <a href="javascript:void(0)">投稿信箱</a>|
+            <a href="javascript:void(0)">联系我们</a>|
+        </div>
+        <div style="margin-top:6px;">
+            归泽日报社版权所有 · 地址：归泽市新闻路18号 · 电话：0532-87654321<br>
+            网站备案号：鲁ICP备0000002号 · 互联网新闻信息服务许可证号：3710000002
+        </div>
+    </div>
+
+<!-- 档案详情弹窗 -->
+<div class="login-mask" id="dailyArticleMask" style="display:none;align-items:center;justify-content:center;">
+    <div style="background:#15140e;border:2px outset #3a2010;width:680px;max-height:85vh;overflow-y:auto;box-shadow:4px 4px 16px rgba(0,0,0,0.6);">
+        <div style="background:linear-gradient(180deg,#3a2010 0%,#2a1010 100%);color:#c5a87a;padding:8px 14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center;">
+            <span>档案详情 · DR-001</span>
+            <span style="cursor:pointer;border:1px solid #c5a87a;width:18px;height:18px;text-align:center;line-height:16px;font-size:12px;" id="dailyArticleClose">×</span>
+        </div>
+        <div style="padding:20px 24px;color:#9a8a65;font-size:13px;line-height:2;" id="dailyArticleBody">
+            <h3 style="color:#8b2a1a;font-size:18px;margin-bottom:8px;font-family:华文中宋,serif;">2008年福溪水库染血事件</h3>
+            <div style="color:#5a4530;font-size:11px;margin-bottom:14px;">档案编号：DR-001 · 整理人：编辑部 · 2008年11月</div>
+            <p style="margin-bottom:12px;text-indent:2em;">2008年11月3日上午，归泽市密咎区福溪水库突然变为血红，覆盖整个流域，异常水体呈血液状。约三个小时后水库恢复正常，然而在这之后仍有多起目睹水域变色的报告。上游无任何化工污染源，经过检测水中隐藻、绿藻和硅藻密度较正常情况偏高，但水华现象特征不明显，三种优势藻类均无毒性。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">有监控画面显示几名市民在变色期间取走了异常水体，而后本市几家医院中数位绝症患者和老年患者奇迹般康复，身体机能器官状态均回到青壮年时期，而调查发现这些患者的家属均购买过来历不明的血液喂给患者，而该血液成分不明，推测为水库中的异常水体。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">在11月4日下午，陆续有市民报警称参与密咎自然露营一日游的家人迟迟未归失去联络，后根据公安和交警部门调查，旅游大巴在经过密咎水库时侧翻，车上人员全部失踪，公安部门将全力搜救遇难群众。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">11月8日，据统计，在水库染血事件后痊愈的数名绝症患者中，有五人开始浑身流血，密咎区大量居民楼用水变成一片血红，该事件引起了群众对供水安全的强烈不安和严重不满。</p>
+            <p style="margin-bottom:12px;text-indent:2em;">据悉，归泽市电视台已经报道该水库的相关事件，电视台陆续跟进了有关福溪水库的新闻。</p>
+            <p style="text-indent:2em;color:#5a4530;font-style:italic;">本档案暂时封存，等待进一步线索。</p>
+        </div>
+    </div>
+</div>
+
+<!-- 登录弹窗 -->
+<div class="login-mask" id="loginMask">
+    <div class="login-box">
+        <div class="login-title">
+            <span>编辑部登录</span>
+            <span class="close" id="loginClose">×</span>
+        </div>
+        <div class="login-body">
+            <div class="row">
+                <label>账号：</label>
+                <input type="text" id="loginUser" autocomplete="off">
+            </div>
+            <div class="row">
+                <label>密码：</label>
+                <input type="password" id="loginPass" autocomplete="off">
+            </div>
+            <div class="error" id="loginError"></div>
+            <div class="submit-row">
+                <button id="loginSubmit">登 录</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</section>
+
+<!-- ========== 归泽电视台（#tv） ========== -->
+<section class="page" id="page-tv" style="display:none">
+
+<div class="top-banner">★ 归泽电视台 GZTV 官方网站 ★ 本台24小时不间断播出 ★ 请使用IE6.0以上浏览器 ★</div>
+
+<div class="header">
+    <h1>归泽电视台 GZTV</h1>
+    <div class="gztv-en">GUI ZE TELEVISION STATION</div>
+    <div class="tv-date" id="tvDate"></div>
+</div>
+
+<div class="deco-line"></div>
+
+<div class="search-bar">
+    <input type="text" id="tvSearchInput" placeholder="输入节目关键词...">
+    <button id="tvSearchBtn">搜索</button>
+</div>
+
+<div class="navbar">
+    <ul>
+        <li><a href="javascript:void(0)">节目单</a></li>
+        <li><a href="javascript:void(0)">新闻</a></li>
+        <li><a href="javascript:void(0)">电视剧</a></li>
+        <li><a href="javascript:void(0)">综艺</a></li>
+        <li><a href="javascript:void(0)">广告服务</a></li>
+    </ul>
+</div>
+
+<div class="container">
+    <div class="tv-content">
+
+        <div class="section-title">◇ 头条新闻</div>
+        <div class="tv-headline">
+            <h3>我市举办夏日文艺晚会 全民共享文化盛宴</h3>
+            <p>8月15日晚，由归泽市文化和旅游局主办的"夏日文艺晚会"在人民广场隆重举行。本市文艺团体与群众代表同台献艺，吸引上万市民到场观看，归泽电视台进行了全程现场直播。</p>
+        </div>
+        <div class="tv-headline">
+            <h3>归泽电视台开通高清频道 信号覆盖全市</h3>
+            <p>经过半年筹备，归泽电视台GZTV-1高清频道于今日正式开播。市民可通过有线数字电视及本站在线直播收看高清节目，画质清晰度较原标清提升四倍。</p>
+        </div>
+        <div class="tv-headline">
+            <h3>大型纪录片《归泽荷塘》将于本周六首播</h3>
+            <p>本台自制三集纪录片《归泽荷塘》将于本周六晚八点在GZTV-1首播。该片历时一年拍摄，记录墨水湖湿地生态与归泽人文风貌，敬请收看。</p>
+        </div>
+
+        <div class="section-title">◇ 今日节目预告</div>
+        <table class="program-table">
+            <tr><th>时段</th><th>节目</th><th>频道</th></tr>
+            <tr><td class="time">18:00</td><td>归泽新闻</td><td>GZTV-1</td></tr>
+            <tr><td class="time">18:30</td><td>归泽天气预报</td><td>GZTV-1</td></tr>
+            <tr><td class="time">19:00</td><td>转播新闻联播</td><td>GZTV-1</td></tr>
+            <tr><td class="time">19:30</td><td>归泽聚焦（专题）</td><td>GZTV-1</td></tr>
+            <tr><td class="time">20:00</td><td>电视剧《荷塘月色》（第12集）</td><td>GZTV-1</td></tr>
+            <tr><td class="time">21:00</td><td>综艺《归泽欢乐夜》</td><td>GZTV-2</td></tr>
+            <tr><td class="time">22:00</td><td>晚间新闻</td><td>GZTV-1</td></tr>
+        </table>
+
+        <div class="section-title">◇ 视频点播</div>
+        <ul class="vod-list">
+            <li><span class="play-icon">▶</span><div class="vod-title">夏日文艺晚会</div><div class="vod-meta">时长 02:13:45</div></li>
+            <li><span class="play-icon">▶</span><div class="vod-title">墨水湖风光</div><div class="vod-meta">时长 00:28:10</div></li>
+            <li><span class="play-icon">▶</span><div class="vod-title">老街夜市纪实</div><div class="vod-meta">时长 00:36:22</div></li>
+            <li><span class="play-icon">▶</span><div class="vod-title">归泽非遗·剪纸</div><div class="vod-meta">时长 00:15:08</div></li>
+            <li><span class="play-icon">▶</span><div class="vod-title">荷花节开幕盛况</div><div class="vod-meta">时长 01:02:30</div></li>
+            <li><span class="play-icon">▶</span><div class="vod-title">少儿才艺大赛</div><div class="vod-meta">时长 01:48:55</div></li>
+        </ul>
+
+    </div>
+
+    <div class="friend-links">
+        <strong>友情链接：</strong>
+        <a href="#home">返回市政府</a>|
+        <a href="#daily">归泽日报</a>|
+        <a href="javascript:void(0)">国家广电总局</a>|
+        <a href="javascript:void(0)">归泽文旅</a>
+    </div>
+</div>
+
+<div class="footer">
+    归泽电视台版权所有 · 地址：归泽市广播路66号 · 电话：0532-88009900<br>
+    广播电视节目制作经营许可证号：（鲁）字第0003号 · 网站备案号：鲁ICP备0000003号
+</div>
+
+<!-- 浮窗广告：廉价弹窗 -->
+<div class="tv-popup-ad" id="tvPopupAd">
+    <span class="ad-close" id="tvAdClose">×</span>
+    <div class="ad-title">诚心许愿 神仙保佑</div>
+    <div class="ad-stars">★ ★ ★ ★ ★</div>
+    <div class="ad-body">慈悲无量 福溪娘娘<br>心诚则灵 百病消除<br>长命百岁 延年益寿<br>敬贡香火 愿成还愿</div>
+    <input type="text" class="ad-input" id="tvWishInput" placeholder="输入你的愿望，看看能不能实现">
+    <button class="ad-submit" id="tvWishBtn">许 愿</button>
+</div>
+
+</section>
+
+<!-- ========== 电视台搜索结果页（#tv-search） ========== -->
+<section class="page" id="page-tv-search" style="display:none">
+    <div class="tvs-container">
+        <div class="tvs-top">
+            <div>
+                <a href="#tv">◀ 归泽电视台首页</a>
+                <a href="#home">市政府</a>
+            </div>
+            <div id="tvsTopDate"></div>
+        </div>
+        <div class="tvs-head">
+            <div class="tvs-logo">归泽电视台</div>
+            <div class="tvs-search">
+                <input type="text" id="tvsSearchInput" placeholder="输入关键词搜索新闻、节目...">
+                <button id="tvsSearchBtn">搜 索</button>
+            </div>
+        </div>
+        <div class="tvs-main">
+            <div class="tvs-result-title">搜索结果：共找到 <em id="tvsCount">0</em> 条与 <em id="tvsKeyword"></em> 相关的新闻</div>
+            <div id="tvsList"></div>
+        </div>
+        <div class="tvs-footer">
+            <div>
+                <a href="#home">返回市政府</a>|
+                <a href="#tv">电视台首页</a>|
+                <a href="javascript:void(0)">联系我们</a>
+            </div>
+            <div style="margin-top:6px;">归泽电视台 版权所有 · 地址：归泽市新闻路1号广电大厦 · 电话：0532-87651234<br>
+            网站备案号：鲁ICP备0000005号</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 电视台文章详情页（#tv-article） ========== -->
+<section class="page" id="page-tv-article" style="display:none">
+    <div class="tva-container">
+        <div class="tva-top">
+            <div>
+                <a href="#tv">◀ 归泽电视台</a>
+                <a href="#home">市政府</a>
+                <a id="tvaBackSearch" href="#tv">◀ 返回搜索结果</a>
+            </div>
+            <div id="tvaTopDate"></div>
+        </div>
+        <div id="tvaContent"></div>
+        <div class="tva-footer">
+            <div>
+                <a href="#home">返回市政府</a>|
+                <a href="#tv">电视台首页</a>|
+                <a href="javascript:void(0)">联系我们</a>
+            </div>
+            <div style="margin-top:6px;">归泽电视台 版权所有 · 地址：归泽市新闻路1号广电大厦<br>
+            网站备案号：鲁ICP备0000005号</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 404 页面（#404） ========== -->
+<section class="page" id="page-404" style="display:none">
+
+<div class="err-box">
+    <div class="err-code">404</div>
+    <div class="err-text">您访问的页面不存在或已失效</div>
+    <div class="err-sub">您所寻找的内容可能已被移除、更名或暂时不可用</div>
+    <a href="#home" class="err-back">返回归泽市政府首页</a>
+</div>
+
+</section>
+
+<!-- ========== 电子上香（#incense） ========== -->
+<section class="page" id="page-incense" style="display:none">
+
+<a href="#home" class="incense-back">← 返回市政府</a>
+
+<div class="incense-title">敬 呈 福 溪 娘 娘</div>
+<div class="incense-sub">· 心 诚 则 灵 ·</div>
+
+<div class="incense-stage">
+    <div class="incense-sticks" id="incenseSticks">
+        <div class="incense-stick"><div class="incense-smoke"></div></div>
+        <div class="incense-stick"><div class="incense-smoke"></div></div>
+        <div class="incense-stick"><div class="incense-smoke"></div></div>
+    </div>
+    <div class="censer"></div>
+</div>
+
+<div class="incense-input-row">
+    <input type="text" class="incense-input" id="incenseInput" placeholder="说说你想告诉福溪娘娘的话">
+    <button class="incense-submit" id="incenseSubmit">敬 呈</button>
+</div>
+
+</section>
+
+<!-- ========== 归泽市博物馆（#museum） ========== -->
+<section class="page" id="page-museum" style="display:none">
+
+<a href="#home" class="museum-back">← 返回市政府</a>
+
+<div class="museum-top-banner">
+    ★ 归泽市博物馆 ★ 国家二级博物馆 ★ 免费开放 ★ 每周一闭馆 ★
+</div>
+
+<div class="museum-header">
+    <h1>归泽市博物馆</h1>
+    <div class="subtitle">GUI ZE SHI BO WU GUAN</div>
+    <div class="subtitle-en">Guize City Museum</div>
+</div>
+
+<div class="museum-deco-line"></div>
+
+<div class="museum-date-bar">
+    <span>今日日期：<span class="museum-date" id="museumDate"></span></span>
+    <span class="museum-notice">★ 欢迎参观归泽市博物馆 ★ 开放时间：9:00-17:00</span>
+</div>
+
+<div class="museum-navbar">
+    <ul>
+        <li><a data-tab="home" class="active">首页</a></li>
+        <li><a data-tab="relics">馆藏精品</a></li>
+        <li><a data-tab="exhibit">临时展览</a></li>
+        <li><a data-tab="shop">文创商城</a></li>
+        <li><a data-tab="guide">参观指南</a></li>
+        <li><a data-tab="about">关于我们</a></li>
+    </ul>
+</div>
+
+<div class="museum-container">
+
+    <!-- 区域A：馆藏精品（默认显示） -->
+    <div class="museum-tab show" id="museumTabRelics">
+        <div class="museum-section-title">◇ 馆藏精品 · 归泽历史文物选粹</div>
+        <div class="relic-list">
+
+            <div class="relic-card">
+                <div class="relic-img">鼎</div>
+                <div class="relic-info">
+                    <div class="relic-name">归泽方鼎</div>
+                    <div class="relic-tag">商代晚期</div>
+                    <div class="relic-meta">出土地：归泽市密咎区福溪遗址</div>
+                    <div class="relic-desc">通高58厘米，重32.4公斤。方腹双立耳，四柱足，腹部饰饕餮纹与云雷纹。器形端庄，纹饰繁缛，为商代晚期青铜礼器精品，国家一级文物。</div>
+                </div>
+            </div>
+
+            <div class="relic-card">
+                <div class="relic-img">马</div>
+                <div class="relic-info">
+                    <div class="relic-name">三彩立马</div>
+                    <div class="relic-tag">唐代</div>
+                    <div class="relic-meta">出土地：归泽市唐墓群M3号墓</div>
+                    <div class="relic-desc">通高42厘米，长46厘米。马首微昂，双耳前竖，四足立于长方形踏板之上。釉色以黄、绿、白三色为主，釉色莹润，造型雄健。</div>
+                </div>
+            </div>
+
+            <div class="relic-card">
+                <div class="relic-img">碗</div>
+                <div class="relic-info">
+                    <div class="relic-name">龙泉窑青瓷碗</div>
+                    <div class="relic-tag">宋代</div>
+                    <div class="relic-meta">出土地：归泽市宋代窖藏</div>
+                    <div class="relic-desc">口径16厘米，高7厘米。敞口弧腹，圈足。通体施梅子青釉，釉色温润如玉，足端无釉处呈火石红色。为宋代龙泉窑典型器物。</div>
+                </div>
+            </div>
+
+            <div class="relic-card">
+                <div class="relic-img">画</div>
+                <div class="relic-info">
+                    <div class="relic-name">归泽八景图</div>
+                    <div class="relic-tag">明代</div>
+                    <div class="relic-meta">来源：1985年征集</div>
+                    <div class="relic-desc">绢本设色，纵32厘米，横210厘米。绘归泽八景：福溪烟雨、密咎晴岚、墨水荷香、归泽晚钟等。笔法工细，设色淡雅，具有重要史料与艺术价值。</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 区域B：文创商城 -->
+    <div class="museum-tab" id="museumTabShop">
+        <div class="museum-section-title">◇ 文创商城 · 把博物馆带回家</div>
+
+        <div class="museum-search-row">
+            <input type="text" id="museumSearchInput" placeholder="搜索文创产品">
+            <button id="museumSearchBtn">搜 索</button>
+        </div>
+
+        <div class="museum-search-result" id="museumSearchResult"></div>
+
+        <div class="shop-grid" id="museumShopGrid">
+
+            <div class="shop-card">
+                <div class="shop-img">🔖</div>
+                <div class="shop-name">归泽八景书签</div>
+                <div class="shop-price">¥28</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">🍵</div>
+                <div class="shop-name">龙泉窑青瓷杯</div>
+                <div class="shop-price">¥128</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">🐎</div>
+                <div class="shop-name">三彩马摆件</div>
+                <div class="shop-price">¥168</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">✉</div>
+                <div class="shop-name">博物馆明信片套装</div>
+                <div class="shop-price">¥38</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">🎖</div>
+                <div class="shop-name">归泽方鼎徽章</div>
+                <div class="shop-price">¥18</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">🧣</div>
+                <div class="shop-name">荷塘月色丝巾</div>
+                <div class="shop-price">¥158</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">🧲</div>
+                <div class="shop-name">归泽老街冰箱贴</div>
+                <div class="shop-price">¥22</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+            <div class="shop-card">
+                <div class="shop-img">📓</div>
+                <div class="shop-name">青铜纹饰笔记本</div>
+                <div class="shop-price">¥48</div>
+                <button class="shop-cart-btn">加入购物车</button>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- 购买表单弹窗 -->
+<div class="museum-buy-mask" id="museumBuyMask">
+    <div class="museum-buy-box">
+        <div class="museum-buy-title">确认订单</div>
+        <div class="museum-buy-product">
+            <div>商品名称：<strong>纯天然山溪水</strong></div>
+            <div>商品价格：<strong>¥6.66</strong></div>
+        </div>
+        <div class="museum-buy-row">
+            <label>姓名：</label>
+            <input type="text" id="museumBuyName" placeholder="请输入收货人姓名" autocomplete="off">
+        </div>
+        <div class="museum-buy-row">
+            <label>手机号：</label>
+            <input type="text" id="museumBuyPhone" placeholder="请输入手机号" autocomplete="off">
+        </div>
+        <div class="museum-buy-row">
+            <label>收货地址：</label>
+            <input type="text" id="museumBuyAddr" placeholder="请输入收货地址" readonly>
+        </div>
+        <div class="museum-buy-buttons">
+            <button id="museumBuyConfirm">确认购买</button>
+            <button id="museumBuyCancel">取 消</button>
+        </div>
+    </div>
+</div>
+
+<!-- 地址自动填入动画层 -->
+<div class="museum-addr-overlay" id="museumAddrOverlay">
+    <div class="museum-addr-label">收货地址：</div>
+    <div class="museum-addr-text" id="museumAddrText"></div>
+</div>
+
+<!-- 第一災 血災 全屏覆盖 -->
+<div class="museum-disaster-overlay" id="museumDisasterOverlay">
+    <div class="museum-disaster-text" id="museumDisasterText">第一災 血災</div>
+</div>
+
+</section>
+
+<!-- ========== 归泽市图书馆（#library） ========== -->
+<section class="page" id="page-library" style="display:none">
+    <div class="lib-container">
+        <div class="lib-topbar">
+            <div>★ 归泽市图书馆电子检索系统 ★</div>
+            <div class="right">
+                <span id="libDateDisplay"></span>
+                <span>读者证号：游客</span>
+            </div>
+        </div>
+        <div class="lib-masthead">
+            <h1>归 泽 市 图 书 馆</h1>
+            <div class="meta">归泽市文化局主管 · 国家一级图书馆 · 建馆1952年</div>
+        </div>
+        <div class="lib-deco"></div>
+        <div class="lib-navbar">
+            <ul>
+                <li><a href="javascript:void(0)">首页</a></li>
+                <li><a href="javascript:void(0)">馆藏检索</a></li>
+                <li><a href="javascript:void(0)">古籍善本</a></li>
+                <li><a href="javascript:void(0)">借阅指南</a></li>
+                <li><a href="javascript:void(0)">关于本馆</a></li>
+            </ul>
+        </div>
+        <div class="lib-search">
+            <input type="text" placeholder="输入书名、作者或关键词检索">
+            <button>检 索</button>
+        </div>
+        <div class="lib-main">
+            <div class="lib-section-title">◇ 古籍善本目录（共 16 册）</div>
+            <div class="book-grid">
+                <div class="book-card"><div class="b-title" id="lunyuTitle" style="cursor:pointer;">论 语</div><div class="b-meta">春秋 · 孔子门人辑</div><div class="b-desc">儒家经典，记录孔子及其弟子言行，共二十篇。</div></div>
+                <div class="book-card"><div class="b-title">道德经</div><div class="b-meta">春秋 · 老子</div><div class="b-desc">道家根本经典，分道经、德经上下篇，约五千言。</div></div>
+                <div class="book-card"><div class="b-title">诗 经</div><div class="b-meta">春秋 · 佚名</div><div class="b-desc">中国最早的诗歌总集，收录西周初年至春秋中叶诗歌305篇。</div></div>
+                <div class="book-card"><div class="b-title">楚 辞</div><div class="b-meta">战国 · 屈原</div><div class="b-desc">中国浪漫主义文学源头，以屈原作品为主，含离骚、九歌、天问等。</div></div>
+                <div class="book-card"><div class="b-title">庄 子</div><div class="b-meta">战国 · 庄周</div><div class="b-desc">道家重要典籍，现存三十三篇，文笔汪洋恣肆，想象奇特。</div></div>
+                <div class="book-card"><div class="b-title">孟 子</div><div class="b-meta">战国 · 孟轲</div><div class="b-desc">记录孟子言行的儒家经典，共七篇，主张性善论、仁政。</div></div>
+                <div class="book-card"><div class="b-title">史 记</div><div class="b-meta">汉 · 司马迁</div><div class="b-desc">中国第一部纪传体通史，记载上自黄帝下至汉武太初年间共三千余年。</div></div>
+                <div class="book-card"><div class="b-title">汉 书</div><div class="b-meta">汉 · 班固</div><div class="b-desc">中国第一部纪传体断代史，记载西汉一代二百三十年史事。</div></div>
+                <div class="book-card"><div class="b-title">论 衡</div><div class="b-meta">汉 · 王充</div><div class="b-desc">古代唯物主义哲学著作，以"疾虚妄"为宗旨，共八十五篇。</div></div>
+                <div class="book-card"><div class="b-title">文心雕龙</div><div class="b-meta">南朝梁 · 刘勰</div><div class="b-desc">中国文学理论批评史上第一部体系严密的文学理论专著。</div></div>
+                <div class="book-card"><div class="b-title">水经注</div><div class="b-meta">北魏 · 郦道元</div><div class="b-desc">古代地理名著，以水道为纲记载地理、历史、民俗、物产。</div></div>
+                <div class="book-card"><div class="b-title">齐民要术</div><div class="b-meta">北魏 · 贾思勰</div><div class="b-desc">中国现存最早最完整的农书，记述农耕、畜牧及农副产品加工。</div></div>
+                <div class="book-card"><div class="b-title">梦溪笔谈</div><div class="b-meta">北宋 · 沈括</div><div class="b-desc">综合性科学著作，涉及天文、数学、地质、医学、艺术等领域。</div></div>
+                <div class="book-card"><div class="b-title">资治通鉴</div><div class="b-meta">北宋 · 司马光</div><div class="b-desc">编年体通史巨著，记载周威烈王至后周世宗共1362年史事。</div></div>
+                <div class="book-card"><div class="b-title">本草纲目</div><div class="b-meta">明 · 李时珍</div><div class="b-desc">中药学集大成之作，收录药物1892种，附方一万一千余首。</div></div>
+                <div class="book-card exodus">
+                    <div class="b-title" id="exodusTitle">出埃及记</div>
+                    <div class="b-meta">佚名 译 · 不明</div>
+                    <div class="b-desc">馆藏编号 GZ-IX-0007。书页残损严重，来历存疑，仅限馆内阅览。</div>
+                </div>
+            </div>
+        </div>
+        <div class="lib-footer">
+            <div>
+                <a href="#home">返回市政府</a>|
+                <a href="javascript:void(0)">本馆概况</a>|
+                <a href="javascript:void(0)">开放时间</a>|
+                <a href="javascript:void(0)">联系我们</a>
+            </div>
+            <div style="margin-top:6px;">
+                归泽市图书馆 · 地址：归泽市文渊路7号 · 电话：0532-87650001<br>
+                网站备案号：鲁ICP备0000003号
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== 书籍内容页（#library-book） ========== -->
+<section class="page" id="page-library-book" style="display:none">
+    <div class="book-content">
+        <a href="#library" class="back-link">← 返回图书馆目录</a>
+        <div class="book-title">蜮 醢 㱩 殬</div>
+
+        <div class="verse">神吩咐摩西说、你要宣告这些话<span class="garble">╋╔╚═</span>法老的心刚硬、<span class="corrupt">不肯容</span>我的百姓去。</div>
+        <div class="verse">耶和华说、我必伸手刑罚<span class="garble">██</span>地、用大能的手<span class="corrupt">重重地</span>刑罚他们<span class="garble">╔╗╔</span>。</div>
+        <div class="verse">你进去见法老、对他说、<span class="corrupt">容我的</span>百姓去、好<span class="garble">┃━┃</span>事奉我。你若<span class="corrupt">不肯</span>释放他们<span class="garble">╋╋╋</span>看哪、必有<span class="corrupt">灾祸</span>临到。</div>
+        <div class="verse">摩西亚伦就<span class="corrupt">照着</span>耶和华所吩咐的行。法老<span class="corrupt">转身</span>归宫、<span class="garble">███</span>也不把这事放在心上。</div>
+        <div class="verse">耶和华对摩西说、你告诉亚伦说、把你的<span class="corrupt">杖伸在</span>水上<span class="garble">╔═══╗</span>使水变作<span class="corrupt">血</span>。</div>
+
+        <div class="plague-title">降 于 埃 及 地 之 灾</div>
+        <div class="plague-list" id="plagueList">
+            <div class="plague-item">
+                <div class="p-head">第 一 災<span class="p-name locked" id="plague1Name">？？？？</span></div>
+                <div class="p-desc">河中殍殣浮于水面、殭殁之魎魅魍魉出。殛之以磔刑、殚殓殗殒殁殪殭殃、殂殒于劓剕之间。魑魅之殚、殓殣以殛殍。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 二 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殁殪之殍遍野、殭殂之声盈耳。魇魅魍魉出没、殛殣殓殗以黥黥笞。殚殁殃殓、殢于殛刑。殇殁之魂、殪于剕劓。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 三 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殛殍遍于宫闱、殭殂满于阡陌。魈魅以殚殓、殗殒于磔绞。殪殁之殃、殣殓以殛。殚殁之魂、殢于殛殍殣殓之间。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 四 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殗殒于劓剕、殭殂于殂于黥笞。魑魅魍魉之殚、殛殣以殓殗。殪殁之殃、殢于殛刑。殇殁之魂、殪殭于磔。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 五 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殛殍殣殓、殗殒殁殪。魈魅之殚、殭殂以殛。殚殁之殃、殢于劓剕黥笞。殇殁之魂、殪殭于磔绞。殓殗殣殍、殛之以刑。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 六 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殭殂之魍魉、殛殣以殓殗。殪殁之殃、殢于殛刑。殚殁之魂、殪殭于磔。殓殗殣殍、殛之以黥笞。殇殁之魑魅、殚殓以殛。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 七 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殛殍殣殓、殗殒殗殒殁殪。魑魅魍魉魈魇之殚、殭殂以殛。殚殁之殃、殢于劓剕。殇殁之魂、殪殭于磔绞黥笞。殓殗殣殍、殛之以刑。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 八 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殭殂之魑魅、殛殣以殓殗。殪殁之殃、殢于殛刑。殚殁之魂、殪殭于磔。殓殗殓殗殣殍、殛之以黥笞劓剕。殇殁之魍魉、殚殓以殛殣。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 九 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殛殍殣殓、殗殒殗殒殁殪。魑魅魍魉魈魇之殚、殭殂以殛。殚殁之殃、殢于劓剕黥笞。殇笞。殇殁之魂、殪殭于磔绞。殓殗殣殍、殛之以刑戮。</div>
+            </div>
+            <div class="plague-item">
+                <div class="p-head">第 十 災<span class="p-name locked">？？？？</span></div>
+                <div class="p-desc">殭殂遍于四方、殛殣殓殗以殛殍。殪殁之殃、殢于殛刑。殚殁之魂、殪殭于磔绞黥笞劓剕。殇殁之魑魅魍魉魈魇、殚殓以殛殣殓。殓殗殓殗殣殍、殛之以刑戮殛。</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+/* ============================================================
+   index.html 的 JS（归泽市政府首页）
+   ============================================================ */
+// 日期显示
+function updateHomeDate() {
+    const now = new Date();
+    const days = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+    const dateStr = now.getFullYear() + '年' +
+        String(now.getMonth() + 1).padStart(2, '0') + '月' +
+        String(now.getDate()).padStart(2, '0') + '日 ' +
+        days[now.getDay()];
+    document.getElementById('currentDate').textContent = dateStr;
+}
+updateHomeDate();
+
+// 乱码字符池
+const garbleChars = ['╋','┃','━','╳','▓','░','▒','█','◊','¶','§','◊','‡','†','¤','Ø','ø','×','÷','¿','¡','~','`','@','#','$','%','^','&','*'];
+
+function garbleText(text) {
+    return text.split('').map(ch => {
+        if (ch === ' ') return ' ';
+        return garbleChars[Math.floor(Math.random() * garbleChars.length)];
+    }).join('');
+}
+
+// 特殊新闻条目 - 鼠标悬浮3秒变乱码
+const specialNews = document.getElementById('specialNews');
+const newsTitle = specialNews.querySelector('.news-title');
+const originalText = newsTitle.textContent;
+let hoverTimer = null;
+let garbleInterval = null;
+let isGarbled = false;
+
+specialNews.addEventListener('mouseenter', function() {
+    hoverTimer = setTimeout(function() {
+        isGarbled = true;
+        specialNews.classList.add('garbled');
+        // 持续变换乱码
+        garbleInterval = setInterval(function() {
+            newsTitle.textContent = garbleText(originalText);
+        }, 80);
+    }, 3000);
+});
+
+specialNews.addEventListener('mouseleave', function() {
+    clearTimeout(hoverTimer);
+    if (garbleInterval) {
+        clearInterval(garbleInterval);
+        garbleInterval = null;
+    }
+    if (isGarbled) {
+        isGarbled = false;
+        specialNews.classList.remove('garbled');
+        newsTitle.textContent = originalText;
+    }
+});
+
+// 点击跳转到怪谈档案馆
+function goToArchive() {
+    window.location.hash = 'archive';
+}
+
+/* ============================================================
+   guaitan.html 的 JS（怪谈档案馆wiki）
+   ============================================================ */
+// =============== 条目切换 ===============
+function showEntry(entryId) {
+    const entries = document.querySelectorAll('#page-archive .entry');
+    entries.forEach(e => e.classList.remove('active'));
+
+    const target = document.getElementById('entry-' + entryId);
+    if (target) target.classList.add('active');
+
+    document.querySelectorAll('#page-archive .entry-nav a').forEach(a => a.classList.remove('active'));
+    document.querySelectorAll('#page-archive .sidebar .sidebar-section:nth-child(2) a').forEach(a => a.classList.remove('active'));
+
+    window.scrollTo(0, 0);
+}
+
+document.querySelectorAll('#page-archive .sidebar .sidebar-section:nth-child(2) a').forEach((link, index) => {
+    const entryIds = ['yelu','hewu','hongwei','wudong','liuying','haiou'];
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelectorAll('#page-archive .sidebar .sidebar-section:nth-child(2) a').forEach(a => a.classList.remove('active'));
+        this.classList.add('active');
+        document.querySelectorAll('#page-archive .entry-nav a').forEach(a => a.classList.remove('active'));
+        document.querySelectorAll('#page-archive .entry-nav a')[index].classList.add('active');
+        showEntry(entryIds[index]);
+    });
+});
+
+document.querySelectorAll('#page-archive .entry-nav a').forEach((link, index) => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelectorAll('#page-archive .entry-nav a').forEach(a => a.classList.remove('active'));
+        this.classList.add('active');
+        document.querySelectorAll('#page-archive .sidebar .sidebar-section:nth-child(2) a').forEach(a => a.classList.remove('active'));
+        document.querySelectorAll('#page-archive .sidebar .sidebar-section:nth-child(2) a')[index].classList.add('active');
+    });
+});
+
+// =============== 柳莺化模式（完成测试后触发） ===============
+// 全站文字变成"某种柳莺"四字 + 少量乱码
+const GARBLE = ['╋','┃','━','╳','▓','░','▒','█','◊','¶','§','‡','†','¤','Ø','ø','×','÷','¿','¡','△','▽','◇','◆','☆','★','○','●','◎','◉','☐','☑','☒','⛌','⛔','⚿'];
+
+function garbleChar() {
+    return GARBLE[Math.floor(Math.random() * GARBLE.length)];
+}
+
+// 替换文本节点内容：大部分替换为"某种柳莺"四个字，少量乱码，极少保留原字符
+function willowifyText(text) {
+    if (!text || text.trim().length < 1) return text;
+    const words = [];
+    const len = text.length;
+    let i = 0;
+    while (i < len) {
+        const r = Math.random();
+        if (r < 0.82) {
+            // 80%+ 概率替换为"某种柳莺"四字
+            words.push('某种柳莺');
+            i += 2 + Math.floor(Math.random() * 3);
+        } else if (r < 0.95) {
+            // 约 13% 概率替换为 1-3 个乱码字符
+            const gLen = 1 + Math.floor(Math.random() * 3);
+            let s = '';
+            for (let k = 0; k < gLen; k++) s += garbleChar();
+            words.push(s);
+            i += gLen;
+        } else {
+            // 极少概率保留原字符
+            words.push(text[i] || '');
+            i += 1;
+        }
+    }
+    return words.join('');
+}
+
+// 遍历所有文本节点（跳过"回来吧"序列相关元素）
+function walkTextNodes(root, fn) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode: function(node) {
+            if (!node.nodeValue || node.nodeValue.trim() === '') return NodeFilter.FILTER_REJECT;
+            const p = node.parentNode;
+            if (p && (p.tagName === 'SCRIPT' || p.tagName === 'STYLE')) return NodeFilter.FILTER_REJECT;
+            // 跳过"回来吧"序列元素及其后代，避免它们被柳莺化
+            let el = node.parentNode;
+            while (el && el !== root) {
+                if (el.id === 'summonBtn' || el.id === 'summonOverlay' ||
+                    el.id === 'poemLayer' || el.id === 'credentialLayer') {
+                    return NodeFilter.FILTER_REJECT;
+                }
+                el = el.parentNode;
+            }
+            return NodeFilter.FILTER_ACCEPT;
+        }
+    });
+    const nodes = [];
+    let n;
+    while (n = walker.nextNode()) nodes.push(n);
+    nodes.forEach(fn);
+}
+
+function enterWillowMode() {
+    document.body.classList.add('willow-mode');
+    const archiveEl = document.getElementById('page-archive');
+    walkTextNodes(archiveEl, function(node) {
+        if (node.parentNode && node.parentNode.dataset.originalText === undefined) {
+            node.parentNode.dataset.originalText = node.nodeValue;
+        }
+        node.nodeValue = willowifyText(node.nodeValue);
+    });
+    // 持续闪烁替换
+    const willowInterval = setInterval(function() {
+        walkTextNodes(archiveEl, function(node) {
+            if (Math.random() < 0.12) {
+                node.nodeValue = willowifyText(node.nodeValue);
+            }
+        });
+    }, 900);
+
+    // 6 秒后显示"回来吧"按钮
+    setTimeout(function() {
+        document.getElementById('summonBtn').style.display = 'block';
+    }, 6000);
+
+    // "回来吧"按钮点击 → 触发满屏序列
+    document.getElementById('summonBtn').addEventListener('click', function() {
+        // 停止柳莺化定时器
+        clearInterval(willowInterval);
+        // 隐藏按钮
+        this.style.display = 'none';
+
+        // 1. 满屏铺满"回来吧"
+        const overlay = document.getElementById('summonOverlay');
+        overlay.classList.add('show');
+        fillScreenWithComeback();
+
+        // 2. 3 秒后切换到繁体诗
+        setTimeout(function() {
+            overlay.classList.remove('show');
+            overlay.innerHTML = '';
+            document.getElementById('poemLayer').classList.add('show');
+        }, 3000);
+
+        // 3. 8 秒后切换到账号密码
+        setTimeout(function() {
+            document.getElementById('poemLayer').classList.remove('show');
+            document.getElementById('credentialLayer').classList.add('show');
+        }, 11000);
+
+        // 4. 6 秒后账号密码消失，序列结束，恢复正常的 wiki 界面
+        setTimeout(function() {
+            document.getElementById('credentialLayer').classList.remove('show');
+            // 恢复所有被柳莺化的文本为原始内容
+            walkTextNodes(archiveEl, function(node) {
+                const parent = node.parentNode;
+                if (parent && parent.dataset.originalText !== undefined) {
+                    node.nodeValue = parent.dataset.originalText;
+                }
+            });
+            // 移除 willow-mode 样式
+            document.body.classList.remove('willow-mode');
+            // 滚动到顶部
+            window.scrollTo(0, 0);
+        }, 17000);
+    });
+}
+
+// 满屏铺满"回来吧"三字
+function fillScreenWithComeback() {
+    const overlay = document.getElementById('summonOverlay');
+    const text = '回来吧';
+    // 估算屏幕能容纳多少字
+    const screenArea = window.innerWidth * window.innerHeight;
+    const charArea = 20 * 20 * 1.3; // 大致每个字占用面积
+    const count = Math.ceil(screenArea / charArea);
+    let html = '';
+    for (let i = 0; i < count; i++) {
+        html += text;
+        // 偶尔换行保证布局自然
+        if (i % 40 === 39) html += '<br>';
+    }
+    overlay.innerHTML = html;
+
+    // 让"回来吧"逐渐变红
+    let progress = 0;
+    const redTimer = setInterval(function() {
+        progress += 0.05;
+        if (progress >= 1) {
+            progress = 1;
+            clearInterval(redTimer);
+        }
+        // 从 #4a1010 渐变到 #d00000
+        const r = Math.round(74 + (208 - 74) * progress);
+        const g = Math.round(16 + (0 - 16) * progress);
+        const b = Math.round(16 + (0 - 16) * progress);
+        overlay.style.color = 'rgb(' + r + ',' + g + ',' + b + ')';
+        overlay.style.textShadow = '0 0 ' + (4 + progress * 12) + 'px rgba(' + r + ',' + g + ',' + b + ',0.7)';
+    }, 100);
+}
+
+// 检测 hash #archive-willow 来触发一次性的柳莺化模式
+// （刷新、正常访问、从归泽市政府进入都不会触发）
+(function checkWillowTrigger() {
+    if (window.location.hash === '#archive-willow') {
+        // 先清除 hash（不刷新页面），这样刷新就不会再触发
+        try {
+            history.replaceState(null, '', '#archive');
+        } catch (e) {}
+        // 稍作延迟，让页面先正常渲染一瞬间，增加违和感
+        setTimeout(enterWillowMode, 600);
+    }
+})();
+
+/* ============================================================
+   liuying_quiz.html 的 JS（柳莺识别测试）
+   ============================================================ */
+// ========== 10 道题目 ==========
+const QUESTIONS = [
+    {
+        q: '观察到一种小型柳莺，腰具明显的柠檬黄色横带，头顶有不清晰的淡色冠纹，翅上具两道清晰的黄白色翼斑。最可能是以下哪一种？',
+        hint: '（提示：这是中国东部迁徙季最常见的小型柳莺之一）',
+        options: ['黄腰柳莺','黄眉柳莺','淡眉柳莺','暗绿柳莺']
+    },
+    {
+        q: '录得一段尖锐、单调、重复的"tzit-tzit-tzit"高叫，每秒约 4 次，持续不断。该鸣声最常对应哪种柳莺？',
+        hint: '（提示：鸣声在野外识别中的权重常高于外观）',
+        options: ['黄眉柳莺','冕柳莺','极北柳莺','灰喉柳莺']
+    },
+    {
+        q: '在海拔 2500 米以上的高山杜鹃灌丛中观察到一种上体橄榄绿、腰黄、头顶冠纹明显的柳莺，且仅具一道翼斑。它最可能是？',
+        hint: '（提示：繁殖海拔较高）',
+        options: ['冕柳莺','黄腰柳莺','四川柳莺','双斑绿柳莺']
+    },
+    {
+        q: '头顶具"三道纹"——中央冠纹淡黄，两侧侧冠纹黑色；眉纹黄色，贯眼纹黑色，头侧对比强烈。这种特征最典型的是？',
+        hint: '（提示：中文俗名中常带"冠纹"二字）',
+        options: ['冠纹柳莺','甘肃柳莺','云南柳莺','黑眉柳莺']
+    },
+    {
+        q: '迁徙季途经华东沿海，体型较大、嘴较长较厚，眉纹长而呈淡黄色，上体偏灰绿，翅上具两道翼斑但常常磨损不清。最可能是？',
+        hint: '（提示：在中国为典型旅鸟）',
+        options: ['极北柳莺','黄眉柳莺','淡眉柳莺','华西柳莺']
+    },
+    {
+        q: '眉纹非常短而淡，几近无；整体灰绿色调，下体灰白色，嘴相对较短。曾长期作为"极北柳莺普通亚种"存在，后被提升为独立种。这种是？',
+        hint: '（提示：英文名常称 Hume\'s Leaf Warbler）',
+        options: ['淡眉柳莺','棕眉柳莺','暗绿柳莺','烟灰柳莺']
+    },
+    {
+        q: '在云南西部高黎贡山观察到一种与黄腰柳莺极相似但鸣声截然不同的鸟：下嘴全黄而黄腰柳莺下嘴端暗。近年才被确认的独立种。这是？',
+        hint: '（提示：以地域命名）',
+        options: ['云南柳莺','四川柳莺','甘肃柳莺','黄腹柳莺']
+    },
+    {
+        q: '一种尾长、整体橄榄褐色、眉纹棕褐色、嘴粗壮略上翘的柳莺属鸟类，在林下或灌丛中活动而不进树冠，也不上下翘尾。最可能是？',
+        hint: '（提示：体型比典型柳莺壮实）',
+        options: ['巨嘴柳莺','乌嘴柳莺','棕腹柳莺','褐柳莺']
+    },
+    {
+        q: '鸣声不是柳莺属典型的"tsi"声，而是清脆的"witchi-witchi-witchi"三音节重复，节奏明快。以下哪种最符合此描述？',
+        hint: '（提示：鸣声常被形容为"三个音节一组"）',
+        options: ['双斑绿柳莺','冕柳莺','橙斑翅柳莺','暗绿柳莺']
+    },
+    {
+        q: '下列哪一种鸟传统上被归入"柳莺属（Phylloscopus）"，但近年分子研究显示其实与鹟莺属亲缘更近？',
+        hint: '（提示：该问题本身就说明了柳莺分类的复杂性）',
+        options: ['金眶鹟莺','黄胸柳莺','黑脸鹟莺','白眶鹟莺']
+    }
+];
+
+// ========== 状态 ==========
+let currentQ = 0;
+let answeredCount = 0;
+
+const quizArea = document.getElementById('quizArea');
+const introBox = document.getElementById('introBox');
+
+function renderQuestion(idx) {
+    const q = QUESTIONS[idx];
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'question active';
+    wrapper.dataset.idx = idx;
+    wrapper.id = 'q-' + idx;
+
+    const num = document.createElement('div');
+    num.className = 'question-number';
+    num.textContent = `QUESTION ${String(idx + 1).padStart(2, '0')} / 10`;
+
+    const qt = document.createElement('div');
+    qt.className = 'question-text';
+    qt.textContent = q.q;
+    const hint = document.createElement('span');
+    hint.className = 'hint';
+    hint.textContent = q.hint;
+    qt.appendChild(hint);
+
+    const ul = document.createElement('ul');
+    ul.className = 'options';
+    const letters = ['A', 'B', 'C', 'D'];
+
+    q.options.forEach((opt, i) => {
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.className = 'option';
+        btn.dataset.letter = letters[i];
+        btn.dataset.idx = i;
+        btn.textContent = opt;
+        btn.addEventListener('click', onOptionClick);
+        li.appendChild(btn);
+        ul.appendChild(li);
+    });
+
+    wrapper.appendChild(num);
+    wrapper.appendChild(qt);
+    wrapper.appendChild(ul);
+
+    quizArea.appendChild(wrapper);
+}
+
+function onOptionClick(e) {
+    const btn = e.currentTarget;
+    const wrapper = btn.closest('.question');
+    const qIdx = parseInt(wrapper.dataset.idx);
+
+    // 禁用所有选项
+    wrapper.querySelectorAll('.option').forEach(b => {
+        b.disabled = true;
+        // 被点击的那个之外，其他变暗
+        if (b !== btn) {
+            b.classList.add('dim');
+        }
+    });
+
+    // 把被选中的选项文字变成"某种柳莺"四个字
+    btn.textContent = '某种柳莺';
+    btn.classList.add('changed');
+
+    // 进度+1
+    answeredCount++;
+    updateProgress();
+
+    // 缓缓消失后进入下一题
+    wrapper.classList.add('fading');
+    setTimeout(() => {
+        wrapper.remove();
+        if (qIdx + 1 < QUESTIONS.length) {
+            renderQuestion(qIdx + 1);
+            currentQ = qIdx + 1;
+            // 滚动到顶部，让用户看到新题
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+            // 全部答完
+            finishQuiz();
+        }
+    }, 1200);
+}
+
+function updateProgress() {
+    document.getElementById('progressFill').style.width =
+        (answeredCount / QUESTIONS.length * 100) + '%';
+    document.getElementById('progressText').textContent =
+        `${answeredCount} / 10`;
+}
+
+// 启动时先渲染第 1 题
+renderQuestion(0);
+
+// ========== 结束 ==========
+function finishQuiz() {
+    // 隐藏 intro
+    introBox.style.display = 'none';
+
+    // 显示结果
+    const rp = document.getElementById('resultPage');
+    rp.classList.add('active');
+    document.getElementById('resultText').innerHTML = `
+        <p>您已完成全部 10 道题。</p>
+        <p style="margin-top:14px;">根据您作答时呈现的<strong>稳定特征</strong>，鉴定结果如下：</p>
+        <p style="margin-top:8px;" class="bad">您所选的每一项，最终都是同一种鸟。</p>
+        <p style="margin-top:14px;">它们不是黄腰，不是黄眉，不是极北，也不是冕柳莺。<br>它们是<strong>某种柳莺</strong>。</p>
+        <p style="margin-top:14px;color:#7a8a5a;font-style:italic;">事实上，您一直都只能辨认出这一种。</p>
+    `;
+
+    // 3 秒后自动跳转回怪谈档案馆，通过 hash #archive-willow 触发一次性柳莺化
+    // （不使用任何持久化存储，刷新或从其他入口进入均不会触发）
+    setTimeout(() => {
+        window.location.hash = 'archive-willow';
+    }, 3000);
+}
+
+/* ============================================================
+   guangze_daily.html 的 JS（归泽日报）
+   ============================================================ */
+// 日期显示
+function updateDailyDate() {
+    const now = new Date();
+    const days = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+    const dateStr = now.getFullYear() + '年' +
+        String(now.getMonth() + 1).padStart(2, '0') + '月' +
+        String(now.getDate()).padStart(2, '0') + '日 ' +
+        days[now.getDay()];
+    document.getElementById('dateDisplay').textContent = dateStr;
+}
+updateDailyDate();
+
+// 登录弹窗控制
+const loginMask = document.getElementById('loginMask');
+const loginBtn = document.getElementById('loginBtn');
+const logoutBtn = document.getElementById('logoutBtn');
+const loginClose = document.getElementById('loginClose');
+const loginSubmit = document.getElementById('loginSubmit');
+const loginUser = document.getElementById('loginUser');
+const loginPass = document.getElementById('loginPass');
+const loginError = document.getElementById('loginError');
+const loginStatus = document.getElementById('loginStatus');
+
+loginBtn.addEventListener('click', function() {
+    loginMask.classList.add('show');
+    loginError.textContent = '';
+    loginUser.focus();
+});
+
+loginClose.addEventListener('click', function() {
+    loginMask.classList.remove('show');
+});
+
+loginMask.addEventListener('click', function(e) {
+    if (e.target === loginMask) {
+        loginMask.classList.remove('show');
+    }
+});
+
+function doLogin() {
+    const u = loginUser.value.trim();
+    const p = loginPass.value;
+    if (!u || !p) {
+        loginError.textContent = '请输入账号和密码';
+        return;
+    }
+    if (u === 'admin' && p === 'admin') {
+        // 登录成功，进入隐藏层
+        document.body.classList.add('dark-mode');
+        loginMask.classList.remove('show');
+        loginBtn.style.display = 'none';
+        logoutBtn.style.display = 'inline-block';
+        loginStatus.textContent = '已登录：编辑部';
+        // 清空输入
+        loginUser.value = '';
+        loginPass.value = '';
+        loginError.textContent = '';
+        // 滚动到顶部
+        window.scrollTo(0, 0);
+    } else {
+        loginError.textContent = '账号或密码错误';
+    }
+}
+
+loginSubmit.addEventListener('click', doLogin);
+
+loginPass.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') doLogin();
+});
+loginUser.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') loginPass.focus();
+});
+
+logoutBtn.addEventListener('click', function() {
+    document.body.classList.remove('dark-mode');
+    loginBtn.style.display = 'inline-block';
+    logoutBtn.style.display = 'none';
+    loginStatus.textContent = '';
+    window.scrollTo(0, 0);
+});
+
+// 归泽日报档案详情弹窗
+(function() {
+    var artLink = document.getElementById('dailyBloodArticle');
+    var mask = document.getElementById('dailyArticleMask');
+    var close = document.getElementById('dailyArticleClose');
+    if (artLink && mask) {
+        artLink.addEventListener('click', function() {
+            mask.style.display = 'flex';
+        });
+    }
+    if (close && mask) {
+        close.addEventListener('click', function() {
+            mask.style.display = 'none';
+        });
+    }
+    if (mask) {
+        mask.addEventListener('click', function(e) {
+            if (e.target === mask) mask.style.display = 'none';
+        });
+    }
+})();
+
+/* ============================================================
+   路由控制器（hash 路由切换页面）
+   ============================================================ */
+function parseHash(hash) {
+    // 将 hash 解析为 { route, query }，支持 #tv-search?q=福溪&id=1 这种形式
+    var h = hash || '';
+    if (h.charAt(0) === '#') h = h.substring(1);
+    var qpIdx = h.indexOf('?');
+    var route = h;
+    var query = {};
+    if (qpIdx >= 0) {
+        route = h.substring(0, qpIdx);
+        var qstr = h.substring(qpIdx + 1);
+        qstr.split('&').forEach(function(p){
+            if (!p) return;
+            var kv = p.split('=');
+            try { query[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || ''); }
+            catch(e) {}
+        });
+    }
+    return { route: route, query: query };
+}
+
+function showPage(hash) {
+    document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
+    let target = '#page-home';
+    let needWillow = false;
+    var parsed = parseHash(hash || '');
+    var route = parsed.route;
+    var q = parsed.query;
+    if (route === 'archive' || route === 'archive-willow') {
+        target = '#page-archive';
+        if (route === 'archive-willow') needWillow = true;
+    }
+    else if (route === 'quiz') target = '#page-quiz';
+    else if (route === 'daily') target = '#page-daily';
+    else if (route === 'tv') target = '#page-tv';
+    else if (route === '404') target = '#page-404';
+    else if (route === 'incense') target = '#page-incense';
+    else if (route === 'museum') target = '#page-museum';
+    else if (route === 'library') target = '#page-library';
+    else if (route === 'library-book') target = '#page-library-book';
+    else if (route === 'tv-search') { target = '#page-tv-search'; renderTvSearchResults(q); }
+    else if (route === 'tv-article') { target = '#page-tv-article'; renderTvArticle(q); }
+    else target = '#page-home';
+    document.querySelector(target).style.display = 'block';
+    window.scrollTo(0, 0);
+    if (needWillow) {
+        try { history.replaceState(null, '', '#archive'); } catch (e) {}
+        if (typeof enterWillowMode === 'function') setTimeout(enterWillowMode, 600);
+    }
+}
+
+window.addEventListener('hashchange', function() {
+    showPage(window.location.hash);
+});
+
+// 初始加载
+showPage(window.location.hash);
+
+/* ============================================================
+   #page-tv 归泽电视台 JS
+   ============================================================ */
+(function(){
+    var d = new Date();
+    var tvDateEl = document.getElementById('tvDate');
+    if (tvDateEl) {
+        tvDateEl.textContent = d.getFullYear() + '年' + (d.getMonth()+1) + '月' + d.getDate() + '日 ' +
+            ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'][d.getDay()];
+    }
+
+    // 电视台新闻数据库
+    var tvNewsDB = [
+        {
+            id: 'fuxi1',
+            title: '福溪水库变色原因查明',
+            date: '2008年11月7日',
+            source: '归泽网-归泽日报',
+            reporter: '昌盛',
+            keywords: ['福溪水库', '林佑明'],
+            body: `<p style="margin-bottom:12px;text-indent:2em;">归泽日报消息，本报记者昨日从市环保局了解到，有热心市民反应的我市密咎区福溪水库近日出现水体颜色异常事件原因已经查明，系文管所考古调查施工所致。</p><p style="margin-bottom:12px;text-indent:2em;">3日上午，环保部门接到福溪水库水体发生变化的报告，市民水库坝址甚至下游宁安村附近水面均呈红色。经调查，系近日于福溪水库中发现的建筑遗址水下探测活动所致。由于福溪水库下方河道沉积物为红褐色，考古作业时设备运行搅起泥沙，最终导致水库水体看起来呈红色。经专家检测，水中隐藻、绿藻和硅藻密度较正常情况偏高，但水华现象特征不明显，三种优势藻类均无毒性。水库坝址上游河段80公里内无工业污染源，排除了工业污染和水华的可能。</p><p style="margin-bottom:12px;text-indent:2em;">目前，我市政府及环保部门已经加强宣传力度，并加强巡查力度，严禁群众在库区以及文物埋藏区域钓鱼、游泳、取水饮用以及灌溉，请各位市民切勿相信饮用红水能治疗疾病的偏方。有关负责人表示，该水库目前已经封锁，居民用水从其他水库调度，并未危害普通居民用水安全。</p>`
+        },
+        {
+            id: 'fuxi2',
+            title: '娘娘庙初步发掘完毕，专家称是重大发现',
+            date: '2009年2月21日',
+            source: '归泽网-归泽日报',
+            reporter: '昌盛',
+            keywords: ['福溪水库', '林佑明'],
+            body: `<p style="margin-bottom:12px;text-indent:2em;">归泽日报消息，本报记者近日从文管局了解到，埋藏在我市密咎区福溪水库下的古代寺庙遗址已经发掘完毕，正预备逐步开展后续遗迹修缮工作。</p><p style="margin-bottom:12px;text-indent:2em;">工作人员介绍，这座寺庙诞生于宋朝时期，距今有700多年的历史，在2008年11月至2009年2月，文管所对福溪水库淹没区进行了考古调查。</p><p style="margin-bottom:12px;text-indent:2em;">福溪水库位于我市密咎区，水库淹没面积4平方公里。在淹没区范围内共有3条支流，东南为清水渠溪，东北为福来溪、柳洛溪。在初步调查中，于水库打捞到一些宋代文物残片和疑似建筑物坍塌后的大型碎片。经过后期潜水勘探，发现确实有建筑遗址存在，于是开展了大面积的抽水挖掘作业。</p><p style="margin-bottom:12px;text-indent:2em;">文官所内的考古专家林佑明表示，该建筑是宋朝时期的一所寺庙，但里面供奉的"福溪娘娘"目前缺乏史料记载，如果将福溪娘娘庙遗址修缮完毕应该能填补我市宋代民间信仰与宗教活动的空白。而庙里的"福溪娘娘"，她的真实身份，仍然需要多方考据和证实。</p>`
+        },
+        {
+            id: 'fuxi3',
+            title: '"福溪娘娘"真身揭露！千年前的竹简居然与这里有关……',
+            date: '2009年4月30日',
+            source: '归泽网-归泽日报',
+            reporter: '王鑫成',
+            keywords: ['林佑明'],
+            body: `<p style="margin-bottom:12px;text-indent:2em;">"她不是神，是个活生生的人——一个被河流记住的姑娘。"</p><p style="margin-bottom:12px;text-indent:2em;">日前，一批从福溪水库中打捞而出的竹简，经初步清洗和释读后，让在场所有考古人员倒吸一口凉气。竹简上赫然出现了连史料上都没有出现过的名字——福溪娘娘。而更令人震惊的是，这位被宋朝人民虔诚供奉的"神灵"，并非虚无缥缈的神话人物，而是一位似乎真实存在过的民间女医。</p><p style="margin-bottom:12px;text-indent:2em;">在日前召开的简牍研究初步成果发布会上，考古专家林佑明语气难掩激动。他双手比划着向记者描述竹简上的内容。"河有女，居于寺。年十七，通百草，赐长生血药，民以为神，敬畏之。"</p><p style="margin-bottom:12px;text-indent:2em;">短短十九个字，却让他反复斟酌了整整三天。"'居于寺'——她住在寺庙里。一个十几岁的姑娘，孤身住在庙中，日夜与草药为伴。村民'以为神''敬畏之'，这几个字就很值得探究。敬畏，既敬又怕。敬的是她妙手回春的本事，怕的是什么呢？我认为可能是怕她的来历。结合考古中发现的其他文物来看，这里的'河有女'应该不是居住在河边，而是从河里来。"林佑明进一步解读道。他认为这种"敬畏"恰恰揭示了古代民间对医者的复杂态度。除了上述十五字的核心记载外，竹简中还提到了"河水洗疾""药食同源""长生血药""心诚愿灵"等具体细节，为进一步还原当时的医术和行医方式提供了珍贵线索，另外竹简上还保留了论语抄本，这体现了归泽市古代教育的兴盛。</p><p style="margin-bottom:12px;text-indent:2em;">然而，一个令人遗憾的现实是——外界至今仍然极度缺乏关于"福溪娘娘"的系统性资料。林佑明坦言，在此次竹简发现之前，学界对这位神灵的记载几乎为零。进一步分析，这种现象与古代民间信仰的传播规律密切相关。"像'福溪娘娘'这样的地方神祇，她的影响力从未超出那条河流的流域范围，几百年过去，寺庙还沉眠在水中，人却模糊了。</p><p style="margin-bottom:12px;text-indent:2em;">采访最后，林佑明对记者透露，这批竹简的进一步研究成果预计将在明年公布。目前，林佑明正联合古文字学、医学史和民俗学等多领域学者，对这批竹简进行跨学科研究，争取探秘这位"澶鍏跺懡"的真实面目。</p>`
+        }
+    ];
+    window.tvNewsDB = tvNewsDB;
+
+    function tvSearch() {
+        var q = (document.getElementById('tvSearchInput').value || '').trim();
+        if (!q) return;
+        window.location.hash = 'tv-search?q=' + encodeURIComponent(q);
+    }
+
+    var sb = document.getElementById('tvSearchBtn');
+    var si = document.getElementById('tvSearchInput');
+    if (sb) sb.addEventListener('click', tvSearch);
+    if (si) si.addEventListener('keydown', function(e){ if (e.key === 'Enter') tvSearch(); });
+
+    // 搜索结果页二次搜索
+    (function(){
+        var sb2 = document.getElementById('tvsSearchBtn');
+        var si2 = document.getElementById('tvsSearchInput');
+        if (sb2) sb2.addEventListener('click', function(){
+            var v = (document.getElementById('tvsSearchInput').value || '').trim();
+            if (!v) return;
+            window.location.hash = 'tv-search?q=' + encodeURIComponent(v);
+        });
+        if (si2) si2.addEventListener('keydown', function(e){
+            if (e.key === 'Enter') {
+                var v = (document.getElementById('tvsSearchInput').value || '').trim();
+                if (!v) return;
+                window.location.hash = 'tv-search?q=' + encodeURIComponent(v);
+            }
+        });
+    })();
+
+    // 浮窗广告关闭按钮：点击隐藏当前浮窗（不写入存储，刷新页面后会再次出现）
+    var adClose = document.getElementById('tvAdClose');
+    if (adClose) adClose.addEventListener('click', function(){
+        var ad = document.getElementById('tvPopupAd');
+        if (ad) ad.style.display = 'none';
+    });
+
+    // 许愿逻辑：非「夭寿其命」→ #404；「夭寿其命」→ #incense
+    function tvWish() {
+        var val = document.getElementById('tvWishInput').value;
+        if (val === '夭寿其命') window.location.hash = 'incense';
+        else window.location.hash = '404';
+    }
+    var wb = document.getElementById('tvWishBtn');
+    var wi = document.getElementById('tvWishInput');
+    if (wb) wb.addEventListener('click', tvWish);
+    if (wi) wi.addEventListener('keydown', function(e){ if (e.key === 'Enter') tvWish(); });
+})();
+
+/* ============================================================
+   电视台搜索结果页 / 文章详情页 渲染函数（由路由调用）
+   ============================================================ */
+(function(){
+    function fmtDate() {
+        var d = new Date();
+        return d.getFullYear() + '年' + (d.getMonth()+1) + '月' + d.getDate() + '日 ' +
+            ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'][d.getDay()];
+    }
+    function htmlSum(body) {
+        // 从 body HTML 中提取前 60 个纯文字字符做摘要
+        var tmp = document.createElement('div');
+        tmp.innerHTML = body;
+        var text = (tmp.innerText || tmp.textContent || '').replace(/\s+/g, '');
+        return text.substring(0, 50) + (text.length > 50 ? '……' : '');
+    }
+    // 当前搜索关键词存起来供"返回搜索结果"链接使用
+    var lastKeyword = '';
+    window.renderTvSearchResults = function(query) {
+        var keyword = (query && query.q) || '';
+        lastKeyword = keyword;
+        var countEl = document.getElementById('tvsCount');
+        var kwEl = document.getElementById('tvsKeyword');
+        var listEl = document.getElementById('tvsList');
+        var dTop = document.getElementById('tvsTopDate');
+        var inp = document.getElementById('tvsSearchInput');
+        if (dTop) dTop.textContent = fmtDate();
+        if (inp) inp.value = keyword;
+        if (kwEl) kwEl.textContent = keyword ? '"' + keyword + '"' : '';
+        var results = [];
+        if (keyword && typeof window.__tvNewsDB !== 'undefined') {
+            results = window.__tvNewsDB.filter(function(n){
+                return n.keywords.indexOf(keyword) >= 0 || n.title.indexOf(keyword) >= 0;
+            });
+        } else if (keyword) {
+            // 回退：从 TV IIFE 内部的 tvNewsDB 拿不到，但我们在 TV IIFE 已经把它挂在全局
+            if (typeof window.tvNewsDB !== 'undefined') {
+                results = window.tvNewsDB.filter(function(n){
+                    return n.keywords.indexOf(keyword) >= 0 || n.title.indexOf(keyword) >= 0;
+                });
+            }
+        }
+        if (countEl) countEl.textContent = String(results.length);
+        if (!listEl) return;
+        if (!keyword) {
+            listEl.innerHTML = '<div class="tvs-empty">请在上方输入关键词搜索</div>';
+            return;
+        }
+        if (results.length === 0) {
+            listEl.innerHTML = '<div class="tvs-empty">未找到与「' + keyword + '」相关的节目或新闻</div>';
+            return;
+        }
+        var html = '';
+        results.forEach(function(n, i){
+            html += '<div class="tvs-item" data-id="' + n.id + '" data-from="' + encodeURIComponent(keyword) + '">' +
+                '<div class="ti-title">▶ ' + n.title + '</div>' +
+                '<div class="ti-meta">' + n.date + ' · ' + n.source + ' · 记者：' + n.reporter + '</div>' +
+                '<div class="ti-sum">' + htmlSum(n.body) + '</div>' +
+                '</div>';
+        });
+        listEl.innerHTML = html;
+        // 绑定事件
+        listEl.querySelectorAll('.tvs-item').forEach(function(el){
+            el.addEventListener('click', function(){
+                var id = el.getAttribute('data-id');
+                var from = el.getAttribute('data-from') || '';
+                var hash = 'tv-article?id=' + id;
+                if (from) hash += '&from=' + from;
+                window.location.hash = hash;
+            });
+        });
+    };
+
+    window.renderTvArticle = function(query) {
+        var id = (query && query.id) || '';
+        var from = (query && query.from) || '';
+        var dTop = document.getElementById('tvaTopDate');
+        if (dTop) dTop.textContent = fmtDate();
+        var backLink = document.getElementById('tvaBackSearch');
+        if (backLink) {
+            if (from) backLink.href = '#tv-search?q=' + encodeURIComponent(from);
+            else backLink.href = '#tv';
+        }
+        var content = document.getElementById('tvaContent');
+        if (!content) return;
+        var article = null;
+        if (typeof window.__tvNewsDB !== 'undefined') {
+            article = window.__tvNewsDB.filter(function(x){ return x.id === id; })[0];
+        } else if (typeof window.tvNewsDB !== 'undefined') {
+            article = window.tvNewsDB.filter(function(x){ return x.id === id; })[0];
+        }
+        if (!article) {
+            content.innerHTML = '<div class="tva-notfound">文章不存在或已失效<br><br><a href="#tv" style="color:#8b0000;">返回电视台首页</a></div>';
+            return;
+        }
+        content.innerHTML =
+            '<div class="tva-head">' +
+                '<div class="tva-title">' + article.title + '</div>' +
+                '<div class="tva-meta">' + article.date + ' · 来源：' + article.source + ' · 记者：' + article.reporter + '</div>' +
+            '</div>' +
+            '<div class="tva-body">' + article.body + '</div>';
+    };
+})();
+
+/* ============================================================
+   #page-incense 电子上香 JS
+   输入「凤兮凤兮何德之衰」触发：三支香 → 持续血字+水滴晕染铺满 → 血水上涨 → 满屏长生血药按钮 → 点击回 #home
+   ============================================================ */
+var incenseTimers = [];
+
+function incenseClearAll() {
+    // 同时清除 setTimeout 与 setInterval 的 ID（浏览器中两者共用同一 ID 空间）
+    incenseTimers.forEach(function(t){ clearTimeout(t); clearInterval(t); });
+    incenseTimers = [];
+    var page = document.getElementById('page-incense');
+    if (!page) return;
+    page.querySelectorAll('.blood-text').forEach(function(el){ el.remove(); });
+    page.querySelectorAll('.incense-ink').forEach(function(el){ el.remove(); });
+    page.querySelectorAll('.elixir-btn').forEach(function(el){ el.remove(); });
+    var flood = document.getElementById('incenseFlood');
+    if (flood) flood.remove();
+    var sticks = document.getElementById('incenseSticks');
+    if (sticks) sticks.classList.remove('show');
+}
+
+function spawnElixirButtons() {
+    var page = document.getElementById('page-incense');
+    if (!page) return;
+    // 按每个按钮约 100×40 + 间距，计算能铺满全屏的网格数量
+    var cellW = 110, cellH = 50;
+    var cols = Math.max(1, Math.floor(window.innerWidth / cellW));
+    var rows = Math.max(1, Math.floor(window.innerHeight / cellH));
+    var startX = (window.innerWidth - cols * cellW) / 2;
+    var startY = (window.innerHeight - rows * cellH) / 2;
+    for (var r = 0; r < rows; r++) {
+        for (var c = 0; c < cols; c++) {
+            var btn = document.createElement('button');
+            btn.className = 'elixir-btn';
+            btn.textContent = '长生血药';
+            // 略带随机偏移，整体仍铺满
+            var jx = (Math.random() - 0.5) * 6;
+            var jy = (Math.random() - 0.5) * 6;
+            btn.style.left = (startX + c * cellW + 5 + jx) + 'px';
+            btn.style.top = (startY + r * cellH + 5 + jy) + 'px';
+            btn.addEventListener('click', elixirClick);
+            page.appendChild(btn);
+        }
+    }
+}
+
+function elixirClick() {
+    // 清除所有血水、血字、晕染、按钮；香熄灭
+    incenseClearAll();
+    // 约1秒后跳转回 #home
+    setTimeout(function(){ window.location.hash = 'home'; }, 1000);
+}
+
+function incenseOffer() {
+    var input = document.getElementById('incenseInput');
+    if (!input) return;
+    if (input.value.trim() !== '凤兮凤兮何德之衰') return;
+    // 清除可能残留的状态后重新开始
+    incenseClearAll();
+    input.value = '';
+
+    var page = document.getElementById('page-incense');
+    var bloodWords = ['长生血药','以命偿命','长生不老','有得有失'];
+
+    // 1. 香炉上出现三支香（点燃 + 青烟）
+    document.getElementById('incenseSticks').classList.add('show');
+
+    // 2. 约2秒后开始持续生成血色字 + 水滴晕染，持续约10秒铺满全屏
+    incenseTimers.push(setTimeout(function(){
+        var bloodInterval = setInterval(function(){
+            // 生成血色字
+            var span = document.createElement('span');
+            span.className = 'blood-text';
+            span.textContent = bloodWords[Math.floor(Math.random() * bloodWords.length)];
+            var x = Math.random() * (window.innerWidth - 120);
+            var y = Math.random() * (window.innerHeight - 60);
+            var fontSize = 16 + Math.random() * 16;        // 16-32px
+            var rotation = Math.random() * 30 - 15;        // -15 ~ 15 度
+            span.style.left = x + 'px';
+            span.style.top = y + 'px';
+            span.style.fontSize = fontSize + 'px';
+            span.style.transform = 'rotate(' + rotation + 'deg)';
+            page.appendChild(span);
+
+            // 同时在该血字位置生成水滴晕染元素（向四周蔓延）
+            var ink = document.createElement('div');
+            ink.className = 'incense-ink';
+            ink.style.left = (x + 40) + 'px';
+            ink.style.top = (y + fontSize / 2) + 'px';
+            var spreadSize = 150 + Math.random() * 150;    // 150-300px
+            ink.style.setProperty('--spread-size', spreadSize + 'px');
+            page.appendChild(ink);
+        }, 70);
+
+        // interval ID 也加入 timers 以便统一清理
+        incenseTimers.push(bloodInterval);
+
+        // 持续 10 秒后停止生成（铺满全屏）
+        incenseTimers.push(setTimeout(function(){
+            clearInterval(bloodInterval);
+        }, 10000));
+    }, 2000));
+
+    // 3. 血字铺满后等1秒，血水从屏幕底部逐渐上涨（t=2s+10s+1s=13s）
+    incenseTimers.push(setTimeout(function(){
+        var flood = document.createElement('div');
+        flood.className = 'blood-flood rising';
+        flood.id = 'incenseFlood';
+        page.appendChild(flood);
+    }, 13000));
+
+    // 4. 血水涨满后（动画8s）等1秒，铺满「长生血药」按钮（t=13s+8s+1s=22s）
+    incenseTimers.push(setTimeout(function(){
+        spawnElixirButtons();
+    }, 22000));
+}
+
+(function(){
+    var sb = document.getElementById('incenseSubmit');
+    var si = document.getElementById('incenseInput');
+    if (sb) sb.addEventListener('click', incenseOffer);
+    if (si) si.addEventListener('keydown', function(e){ if (e.key === 'Enter') incenseOffer(); });
+})();
+
+// 离开上香页时清理残留状态，避免计时器继续在隐藏页执行
+window.addEventListener('hashchange', function(){
+    if (window.location.hash !== '#incense') {
+        incenseClearAll();
+    }
+});
+
+/* ============================================================
+   #page-museum 归泽市博物馆 JS
+   导航切换 / 文创商城搜索 / 长生血药购买流程
+   ============================================================ */
+var museumTimers = [];
+
+function museumClearAllTimers() {
+    museumTimers.forEach(function(t){ clearTimeout(t); clearInterval(t); });
+    museumTimers = [];
+}
+
+// 日期显示
+function updateMuseumDate() {
+    var el = document.getElementById('museumDate');
+    if (!el) return;
+    var now = new Date();
+    var days = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+    el.textContent = now.getFullYear() + '年' +
+        String(now.getMonth() + 1).padStart(2, '0') + '月' +
+        String(now.getDate()).padStart(2, '0') + '日 ' +
+        days[now.getDay()];
+}
+updateMuseumDate();
+
+// 导航切换：文创商城独立一个tab；其余均显示馆藏精品
+function museumSwitchTab(tab) {
+    var relics = document.getElementById('museumTabRelics');
+    var shop = document.getElementById('museumTabShop');
+    if (!relics || !shop) return;
+    if (tab === 'shop') {
+        relics.classList.remove('show');
+        shop.classList.add('show');
+    } else {
+        // home / relics / exhibit / guide / about → 均显示馆藏精品
+        shop.classList.remove('show');
+        relics.classList.add('show');
+        // 离开商城时清空搜索结果，恢复商品网格
+        var result = document.getElementById('museumSearchResult');
+        var grid = document.getElementById('museumShopGrid');
+        if (result) { result.innerHTML = ''; result.style.display = 'none'; }
+        if (grid) { grid.style.display = 'grid'; }
+        var input = document.getElementById('museumSearchInput');
+        if (input) input.value = '';
+    }
+    // 高亮当前导航
+    document.querySelectorAll('#page-museum .museum-navbar li a').forEach(function(a){
+        a.classList.remove('active');
+    });
+    var activeLink = document.querySelector('#page-museum .museum-navbar li a[data-tab="' + tab + '"]');
+    if (activeLink) activeLink.classList.add('active');
+}
+
+document.querySelectorAll('#page-museum .museum-navbar li a').forEach(function(link){
+    link.addEventListener('click', function(e){
+        e.preventDefault();
+        museumSwitchTab(this.dataset.tab);
+    });
+});
+
+// 文创商城搜索
+function museumSearch() {
+    var input = document.getElementById('museumSearchInput');
+    if (!input) return;
+    var val = input.value.trim();
+    var result = document.getElementById('museumSearchResult');
+    var grid = document.getElementById('museumShopGrid');
+    if (!result || !grid) return;
+
+    if (val === '长生血药') {
+        // 显示「纯天然山溪水」商品
+        result.innerHTML =
+            '<div class="shop-card shop-card-special" style="max-width:240px;margin:0 auto;">' +
+                '<div class="shop-img">💧</div>' +
+                '<div class="shop-name">纯天然山溪水</div>' +
+                '<div class="shop-price">¥6.66</div>' +
+                '<div class="shop-desc">采自归泽市密咎区福溪水库上游，天然纯净，回味甘甜</div>' +
+                '<button class="shop-buy-btn" id="museumBuyNowBtn">立即购买</button>' +
+            '</div>';
+        result.style.display = 'block';
+        grid.style.display = 'none';
+        var buyBtn = document.getElementById('museumBuyNowBtn');
+        if (buyBtn) buyBtn.addEventListener('click', museumOpenBuy);
+    } else {
+        // 未找到相关商品
+        result.innerHTML = '<div class="museum-no-result">未找到相关商品</div>';
+        result.style.display = 'block';
+        grid.style.display = 'none';
+    }
+}
+
+(function(){
+    var sb = document.getElementById('museumSearchBtn');
+    var si = document.getElementById('museumSearchInput');
+    if (sb) sb.addEventListener('click', museumSearch);
+    if (si) si.addEventListener('keydown', function(e){ if (e.key === 'Enter') museumSearch(); });
+})();
+
+// 购买流程：弹窗
+function museumOpenBuy() {
+    var mask = document.getElementById('museumBuyMask');
+    if (!mask) return;
+    // 清空表单
+    var name = document.getElementById('museumBuyName');
+    var phone = document.getElementById('museumBuyPhone');
+    var addr = document.getElementById('museumBuyAddr');
+    if (name) name.value = '';
+    if (phone) phone.value = '';
+    if (addr) addr.value = '';
+    mask.classList.add('show');
+}
+
+function museumCloseBuy() {
+    var mask = document.getElementById('museumBuyMask');
+    if (mask) mask.classList.remove('show');
+}
+
+// 确认购买 → 关闭弹窗 → 地址自动填入动画 → 第一災 血災 → 飞灰 → 回 #home
+function museumConfirmBuy() {
+    museumCloseBuy();
+    // 启动地址自动填入动画
+    var overlay = document.getElementById('museumAddrOverlay');
+    var textEl = document.getElementById('museumAddrText');
+    if (!overlay || !textEl) return;
+    textEl.innerHTML = '';
+    overlay.classList.add('show');
+
+    var addr = '归泽市密咎区福溪水库';
+    var i = 0;
+    var typeInterval = setInterval(function(){
+        if (i >= addr.length) {
+            clearInterval(typeInterval);
+            // 1秒后触发第一災 血災
+            museumTimers.push(setTimeout(museumTriggerDisaster, 1000));
+            return;
+        }
+        var span = document.createElement('span');
+        span.className = 'museum-addr-char';
+        span.textContent = addr[i];
+        textEl.appendChild(span);
+        i++;
+    }, 280);
+    museumTimers.push(typeInterval);
+}
+
+// 第一災 血災 效果
+function museumTriggerDisaster() {
+    // 隐藏地址层
+    var addrOverlay = document.getElementById('museumAddrOverlay');
+    if (addrOverlay) addrOverlay.classList.remove('show');
+
+    // 显示灾难层
+    var overlay = document.getElementById('museumDisasterOverlay');
+    var textEl = document.getElementById('museumDisasterText');
+    if (!overlay || !textEl) return;
+    // 重置类
+    textEl.classList.remove('museum-show', 'museum-ash');
+    textEl.style.opacity = '';
+    textEl.style.animation = 'none';
+    // 触发重排，确保动画重新播放
+    void textEl.offsetWidth;
+    textEl.style.animation = '';
+    overlay.classList.add('show');
+    textEl.classList.add('museum-show');
+
+    // 出现动画约 2.5s → 停留至 3s → 触发飞灰
+    museumTimers.push(setTimeout(function(){
+        textEl.classList.remove('museum-show');
+        textEl.classList.add('museum-ash');
+        // 飞灰动画约 2.5s → 等1s → 跳回 #home
+        museumTimers.push(setTimeout(function(){
+            overlay.classList.remove('show');
+            textEl.classList.remove('museum-ash');
+            // 解锁图书馆《出埃及记》第一灾「血災」
+            try { sessionStorage.setItem('museum_blood_disaster_unlocked', '1'); } catch(e) {}
+            museumTimers.push(setTimeout(function(){
+                window.location.hash = 'home';
+            }, 1000));
+        }, 2500));
+    }, 3000));
+}
+
+(function(){
+    var confirmBtn = document.getElementById('museumBuyConfirm');
+    var cancelBtn = document.getElementById('museumBuyCancel');
+    if (confirmBtn) confirmBtn.addEventListener('click', museumConfirmBuy);
+    if (cancelBtn) cancelBtn.addEventListener('click', museumCloseBuy);
+})();
+
+// 离开博物馆页时清理残留状态，避免计时器继续在隐藏页执行
+window.addEventListener('hashchange', function(){
+    if (window.location.hash !== '#museum') {
+        museumClearAllTimers();
+        var buyMask = document.getElementById('museumBuyMask');
+        if (buyMask) buyMask.classList.remove('show');
+        var addrOverlay = document.getElementById('museumAddrOverlay');
+        if (addrOverlay) addrOverlay.classList.remove('show');
+        var disasterOverlay = document.getElementById('museumDisasterOverlay');
+        if (disasterOverlay) disasterOverlay.classList.remove('show');
+        var disasterText = document.getElementById('museumDisasterText');
+        if (disasterText) {
+            disasterText.classList.remove('museum-show', 'museum-ash');
+            disasterText.style.opacity = '';
+            disasterText.style.animation = '';
+        }
+        var addrText = document.getElementById('museumAddrText');
+        if (addrText) addrText.innerHTML = '';
+        // 恢复商城默认状态
+        var result = document.getElementById('museumSearchResult');
+        var grid = document.getElementById('museumShopGrid');
+        if (result) { result.innerHTML = ''; result.style.display = 'none'; }
+        if (grid) { grid.style.display = 'grid'; }
+        var input = document.getElementById('museumSearchInput');
+        if (input) input.value = '';
+        var relics = document.getElementById('museumTabRelics');
+        var shop = document.getElementById('museumTabShop');
+        if (relics && shop) {
+            shop.classList.remove('show');
+            relics.classList.add('show');
+        }
+        document.querySelectorAll('#page-museum .museum-navbar li a').forEach(function(a){
+            a.classList.remove('active');
+        });
+        var homeLink = document.querySelector('#page-museum .museum-navbar li a[data-tab="home"]');
+        if (homeLink) homeLink.classList.add('active');
+    }
+});
+
+/* ============================================================
+   归泽市图书馆 JS
+   ============================================================ */
+// 日期显示
+function updateLibDate() {
+    var now = new Date();
+    var days = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+    var s = now.getFullYear() + '年' +
+        String(now.getMonth() + 1).padStart(2, '0') + '月' +
+        String(now.getDate()).padStart(2, '0') + '日 ' + days[now.getDay()];
+    var el = document.getElementById('libDateDisplay');
+    if (el) el.textContent = s;
+}
+updateLibDate();
+
+// 《论语》卡片连续点击三次，标题变为「凤兮凤兮何德之衰」
+(function() {
+    var title = document.getElementById('lunyuTitle');
+    if (!title) return;
+    var clickCount = 0;
+    var resetTimer = null;
+    title.addEventListener('click', function() {
+        clickCount++;
+        clearTimeout(resetTimer);
+        if (clickCount >= 3) {
+            title.textContent = '凤兮凤兮何德之衰';
+            title.style.color = '#8b0000';
+            title.style.textShadow = '0 0 8px rgba(139,0,0,0.5)';
+            clickCount = 0;
+            return;
+        }
+        resetTimer = setTimeout(function() { clickCount = 0; }, 1500);
+    });
+})();
+
+// 《出埃及记》书名悬浮乱码 → 变为「蜮醢㱩殬」并可点击
+(function() {
+    var title = document.getElementById('exodusTitle');
+    if (!title) return;
+    var garbleChars = '╋╔╚═╗╠╬╣╚║━┃█▓▒░◆◇○●※§¶†‡';
+    var garbleTimer = null;
+    var stageTimer = null;
+    var unlocked = false;
+
+    function startGarble() {
+        title.textContent = '出埃及记'; // 重置
+        var count = 0;
+        garbleTimer = setInterval(function() {
+            var s = '';
+            for (var i = 0; i < 4; i++) {
+                s += garbleChars.charAt(Math.floor(Math.random() * garbleChars.length));
+            }
+            title.textContent = s;
+            count++;
+        }, 100);
+        stageTimer = setTimeout(function() {
+            clearInterval(garbleTimer);
+            title.textContent = '蜮醢㱩殬';
+            title.classList.add('unlocked');
+            unlocked = true;
+        }, 1500);
+    }
+
+    function resetTitle() {
+        clearInterval(garbleTimer);
+        clearTimeout(stageTimer);
+        if (!unlocked) {
+            title.textContent = '出埃及记';
+        }
+        // 保持 unlocked 状态直到鼠标离开
+        title.classList.remove('unlocked');
+        unlocked = false;
+        title.textContent = '出埃及记';
+    }
+
+    title.addEventListener('mouseenter', startGarble);
+    title.addEventListener('mouseleave', resetTitle);
+    title.addEventListener('click', function() {
+        if (title.classList.contains('unlocked')) {
+            window.location.hash = 'library-book';
+        }
+    });
+})();
+
+// 检查第一灾解锁状态，更新 #plague1Name
+function checkPlague1Unlock() {
+    var unlocked = false;
+    try {
+        unlocked = sessionStorage.getItem('museum_blood_disaster_unlocked') === '1';
+    } catch (e) {}
+    var p1 = document.getElementById('plague1Name');
+    if (p1) {
+        if (unlocked) {
+            p1.textContent = '血 災';
+            p1.classList.remove('locked');
+            p1.classList.add('unlocked');
+        } else {
+            p1.textContent = '？？？？';
+            p1.classList.add('locked');
+            p1.classList.remove('unlocked');
+        }
+    }
+}
+// 每次 hashchange 都检查（这样从博物馆购买回来后刷新图书馆书籍页能看到解锁）
+window.addEventListener('hashchange', checkPlague1Unlock);
+checkPlague1Unlock();
+</script>
+
+</body>
+</html>
